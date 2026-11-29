@@ -185,22 +185,22 @@ This project has recently gained unexpected attention. It was created for person
 
 ## Basic Analysis
 - **Total products scraped**: 1178
-- **Total value**: $129,379.69
-- **Average price**: $109.83
+- **Total value**: $128,893.32
+- **Average price**: $109.42
 
 ## Database Changes
 - **New products added**: 1
 - **Existing products updated**: 1177
-- **Price changes detected**: 21
-- **Stock/availability changes**: 14
-- **Discontinued products**: 0
+- **Price changes detected**: 26
+- **Stock/availability changes**: 10
+- **Discontinued products**: 1
 
 ## Top 5 Brands
 
 | Brand | Count |
 |-------|-------|
 | Member's Selection | 178 |
-|  | 150 |
+|  | 149 |
 | Swiss | 15 |
 | Badia | 14 |
 | Kirkland Signature | 12 |
@@ -223,31 +223,31 @@ This project has recently gained unexpected attention. It was created for person
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1091
-- **Price increases**: 516
-- **Price decreases**: 519
-- **Average increase**: 6.9%
-- **Average decrease**: -5.2%
+- **Total price changes**: 1079
+- **Price increases**: 504
+- **Price decreases**: 518
+- **Average increase**: 6.5%
+- **Average decrease**: -5.0%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Gwaltney Chicken Bologna 2 Units / 567 g | $24.70 | $63.95 | $+39.25 | +158.9% | Increase |
-| Frozen Imported Pork Leg Slices | $91.68 | $91.45 | $-0.23 | -0.3% | Decrease |
-| Papaya | $38.60 | $38.57 | $-0.03 | -0.1% | Decrease |
-| Member's Selection Frozen Boneless Pork Loin Roast Tray | $92.34 | $92.56 | $+0.22 | +0.2% | Increase |
-| Frozen Lamb Leg Whole Vacuum Packed | $389.82 | $391.83 | $+2.01 | +0.5% | Increase |
-| Fresh Bone-in Chicken Thighs Tray | $69.73 | $69.67 | $-0.06 | -0.1% | Decrease |
-| Frozen Lamb Leg Whole Boneless Tray Pack | $319.88 | $322.21 | $+2.33 | +0.7% | Increase |
-| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $159.01 | $159.37 | $+0.36 | +0.2% | Increase |
-| Fresh Whole Chicken for Frying Bag | $293.84 | $294.18 | $+0.34 | +0.1% | Increase |
-| Fresh Chicken Thighs Boneless Bag | $356.58 | $356.10 | $-0.48 | -0.1% | Decrease |
-| Frozen Lamb Shoulder Chops Tray | $128.09 | $128.27 | $+0.18 | +0.1% | Increase |
-| Frozen Boneless Skinless Chicken Breast Tray | $201.63 | $201.79 | $+0.16 | +0.1% | Increase |
-| Member's Selection Chilled Boneless Beef Eye of Round Roast, Tray | $220.24 | $219.43 | $-0.81 | -0.4% | Decrease |
-| Frozen Bone-In Pork Spare Rib Vacuum Packaged | $167.64 | $166.99 | $-0.65 | -0.4% | Decrease |
-| Watermelon 1 kg / 2.2 lb | $81.92 | $81.80 | $-0.12 | -0.1% | Decrease |
+| Fine Choice Fresh Marinated Chicken Tray | $92.36 | $92.13 | $-0.23 | -0.2% | Decrease |
+| Member's Selection Chilled Chicken Liver, Tray Pack | $30.92 | $31.02 | $+0.10 | +0.3% | Increase |
+| Frozen Bone-In Goat Carcass Case | $1223.13 | $1193.55 | $-29.58 | -2.4% | Decrease |
+| Frozen Pork Belly Skin On Sliced Tray  | $103.17 | $102.19 | $-0.98 | -0.9% | Decrease |
+| Frozen Imported Pork Leg Slices | $91.45 | $91.68 | $+0.23 | +0.3% | Increase |
+| Papaya | $38.57 | $38.47 | $-0.10 | -0.3% | Decrease |
+| Member's Selection Frozen Boneless Pork Loin Roast Tray | $92.56 | $92.77 | $+0.21 | +0.2% | Increase |
+| Frozen Lamb Leg Whole Boneless Tray Pack | $322.21 | $319.88 | $-2.33 | -0.7% | Decrease |
+| Ribeye Choice Fillet Fresh Tray | $379.91 | $382.59 | $+2.68 | +0.7% | Increase |
+| Fresh Whole Chicken for Frying Bag | $294.18 | $293.84 | $-0.34 | -0.1% | Decrease |
+| Member's Selection Frozen Bone-In Lamb Shoulder Round Tray | $135.54 | $135.73 | $+0.19 | +0.1% | Increase |
+| Fresh Chicken Thighs Boneless Tray | $89.11 | $89.24 | $+0.13 | +0.1% | Increase |
+| Zespri Red Kiwi 453 g / 1 lb | $0.00 | $39.95 | $+39.95 | +100.0% | New |
+| Fresh Chicken Thighs Boneless Bag | $356.10 | $355.86 | $-0.24 | -0.1% | Decrease |
+| Member's Selection Frozen Bone-In Pork Shoulder Picnic Stew, Tray | $62.85 | $62.75 | $-0.10 | -0.2% | Decrease |
 
 ## Biggest Price Increases (All Time)
 
@@ -283,6 +283,7 @@ This project has recently gained unexpected attention. It was created for person
 
 | Product | Brand | Last Known Price | Discontinued Date |
 |---------|-------|------------------|-------------------|
+| Small Red Potato 1.3 kg / 3 lb |  | $47.95 | 2026-11-28 |
 | Lettuce 2 Units |  | $21.95 | 2026-11-26 |
 | Demerara Gold Brown Sugar 5 kg / 11 lb | Demerara Gold | $53.95 | 2026-11-25 |
 | Pier 33 Coho Salmon Steak Frozen, Skin on 1 kg / 2.2 lb | Pier 33 | $219.95 | 2026-11-25 |
@@ -292,10 +293,9 @@ This project has recently gained unexpected attention. It was created for person
 | Member's Selection Freshly Prepared Tuna Salad Wraps 4 Units | Member's Selection | $64.95 | 2026-11-23 |
 | Suzy's Cream Cheesecakes Black Forest Cherry Cheesecake 12 Slices | Suzy's Cream Cheesecakes | $184.95 | 2026-11-22 |
 | Fresh Start Mauby Concentrate 3 Units / 750 mL / 25.3 oz | Fresh Start | $39.95 | 2026-11-22 |
-| Nature Valley Protein Chewy Bars 26 Units / 40 g | Nature Valley | $189.95 | 2026-11-20 |
 
 ## New Products Added Today
 
 | Product | Brand | Price | Category |
 |---------|-------|-------|----------|
-| Mr. Brownie Galactic Brownies 40 Units / 25 g / 0.88 oz | Mr. Brownie | $139.95 | G10D03 |
+| Zespri Red Kiwi 453 g / 1 lb | Zespri | $39.95 | G10D03 |
