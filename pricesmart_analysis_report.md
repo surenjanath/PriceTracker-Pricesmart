@@ -1,16 +1,16 @@
 # PriceSmart Products Analysis Report
 
 ## Basic Analysis
-- **Total products scraped**: 1181
-- **Total value**: $126,197.25
-- **Average price**: $106.86
+- **Total products scraped**: 1182
+- **Total value**: $126,562.09
+- **Average price**: $107.07
 
 ## Database Changes
 - **New products added**: 1
-- **Existing products updated**: 1180
-- **Price changes detected**: 40
+- **Existing products updated**: 1181
+- **Price changes detected**: 106
 - **Stock/availability changes**: 22
-- **Discontinued products**: 1
+- **Discontinued products**: 3
 
 ## Top 5 Brands
 
@@ -29,42 +29,42 @@
 | Mr. Brownie Galactic Brownies 40 Units / 25 g / 0.88 oz | Mr. Brownie | $139.95 | true |
 | Member's Selection Vanilla Greek Yogurt 907 g / 2 lb  | Member's Selection | $49.95 | true |
 | Member’s Selection Variety Freshly Baked Cookies 18 Units | Member's Selection | $74.95 | true |
+| Mission Carb Balance Flour Tortillas 680 g / 1.5 lb | Mission | $84.95 | true |
 | Bombolo Biscotti Decorated Christmas Cookies | Bombolo Biscotti | $75.95 | true |
 | Member’s Selection Freshly Baked Chocolate Cookies 18 Units | Member's Selection | $74.95 | true |
-| Nongshim Shin Ramyun Korean Spicy Instant Noodle Soup 8 Units / 120 g / 4.23 oz | Nongshim | $72.95 | true |
 | Rainbow Organic Lentils 2.27 kg / 5 lb | Rainbow | $21.95 | true |
 | Rainbow Chickpeas 2.2 kg / 5 lb | Rainbow | $21.95 | true |
-| Mission Carb Balance Flour Tortillas 680 g / 1.5 lb | Mission | $84.95 | true |
-| Rainbow Black-Eyed Peas 2.2 kg / 5 lb | Rainbow | $39.95 | true |
+| Nongshim Shin Ramyun Korean Spicy Instant Noodle Soup 8 Units / 120 g / 4.23 oz | Nongshim | $74.95 | true |
+| Rainbow Red Beans Organic Legumes 2.27 kg / 5 lb | Rainbow | $52.95 | true |
 
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1149
-- **Price increases**: 546
-- **Price decreases**: 557
-- **Average increase**: 8.5%
-- **Average decrease**: -5.4%
+- **Total price changes**: 1172
+- **Price increases**: 540
+- **Price decreases**: 586
+- **Average increase**: 8.6%
+- **Average decrease**: -5.5%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| García Meat Sausage 794 g / 1.75 lb | $39.70 | $64.95 | $+25.25 | +63.6% | Increase |
-| Frozen Bone-In Smoked Pork Loin, Vacuum Packaged, Whole Piece | $76.49 | $75.22 | $-1.27 | -1.7% | Decrease |
-| Food With Purpose GO ALOE Sparkling Aloe Beverage in Assorted Flavors - No Added Sugar 12 Units / 250 mL / 8.5 oz | $49.70 | $109.95 | $+60.25 | +121.2% | Increase |
-| Frozen Beef Feet  | $118.76 | $119.05 | $+0.29 | +0.2% | Increase |
-| Member's Selection Ready-to-Eat Barbecue Flavored Chicken Wings | $172.74 | $172.47 | $-0.27 | -0.2% | Decrease |
-| Frozen Sliced Turkey Drumsticks | $142.36 | $142.26 | $-0.10 | -0.1% | Decrease |
-| Just About Foods Mango Organic Dried Mango 15 Units / 28.35 g / 0.89 oz | $40.70 | $126.95 | $+86.25 | +211.9% | Increase |
-| Member's Selection Frozen Boneless Pork Loin Roast Tray | $93.09 | $93.30 | $+0.21 | +0.2% | Increase |
-| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $159.01 | $158.31 | $-0.70 | -0.4% | Decrease |
-| Orchard Assorted Flavored Juice Boxes 24 Units / 250 mL / 8.45 oz | $94.95 | $108.95 | $+14.00 | +14.7% | Increase |
-| Member's Selection Frozen Boneless Pork Butt Stew Tray | $78.75 | $78.63 | $-0.12 | -0.2% | Decrease |
-| Orchard Orange Juice with Vitamin C 6 Units / 1 L / 33.8 oz | $56.95 | $70.95 | $+14.00 | +24.6% | Increase |
-| Fresh Chicken Mixed Parts Tray | $78.02 | $77.92 | $-0.10 | -0.1% | Decrease |
-| Member's Selection Frozen Bone-In Pork Shoulder Picnic Stew, Tray | $62.66 | $62.56 | $-0.10 | -0.2% | Decrease |
-| Stahl Meyer Whole Smoked Frozen Turkey Thigh | $185.98 | $186.80 | $+0.82 | +0.4% | Increase |
+| Signature Berries Bakery Artisan Sorrel Cheesecake with Crunchy Cookie Base 12 Slices | $184.95 | $144.95 | $-40.00 | -21.6% | Decrease |
+| Karibbean Flavours Geera Ground Roasted 475 g | $49.95 | $44.70 | $-5.25 | -10.5% | Decrease |
+| Fresh Bone-in Chicken Thighs Tray | $69.53 | $69.73 | $+0.20 | +0.3% | Increase |
+| Fresh Chicken Thighs Boneless Bag | $355.14 | $356.58 | $+1.44 | +0.4% | Increase |
+| Member's Selection Havarti Cheese 680 g / 1.5 lb  | $39.70 | $92.95 | $+53.25 | +134.1% | Increase |
+| Frozen Bone-In Goat Carcass Case | $1193.55 | $1223.13 | $+29.58 | +2.5% | Increase |
+| Frozen Lamb Shoulder Case | $1272.25 | $1286.84 | $+14.59 | +1.1% | Increase |
+| Frozen Pork Belly Skin On Sliced Tray  | $103.17 | $102.93 | $-0.24 | -0.2% | Decrease |
+| Frozen Imported Pork Leg Slices | $91.45 | $90.98 | $-0.47 | -0.5% | Decrease |
+| Pork Belly with Skin Frozen Vacuum Packaged | $252.11 | $254.51 | $+2.40 | +1.0% | Increase |
+| Frozen Beef Feet  | $119.05 | $123.27 | $+4.22 | +3.5% | Increase |
+| Member's Selection Ready-to-Eat Barbecue Flavored Chicken Wings | $172.47 | $162.94 | $-9.53 | -5.5% | Decrease |
+| Stahl Meyer Whole Smoked Frozen Turkey Thigh | $158.54 | $124.07 | $-34.47 | -21.7% | Decrease |
+| Copper Kettle Dark Chocolate Truffles with Sea Salt 448 g / 16 oz | $149.95 | $154.95 | $+5.00 | +3.3% | Increase |
+| Chilled Boneless Beef Eye of Round Steak Tray Pack | $184.06 | $184.34 | $+0.28 | +0.2% | Increase |
 
 ## Biggest Price Increases (All Time)
 
@@ -100,19 +100,19 @@
 
 | Product | Brand | Last Known Price | Discontinued Date |
 |---------|-------|------------------|-------------------|
+| Chung Chun Panko Style Bread Crumbs 900 g / 31.74 oz | Chung Chun | $47.95 | 2026-12-02 |
+| Toppers Snacks Assorted Snacks Family Size Pack 30 Units | Toppers | $34.95 | 2026-12-02 |
+| El Exquisito Sabor Traditional Tiramisu with Ladyfingers and Mascarpone | El Exquisito Sabor | $25.70 | 2026-12-02 |
 | Fresh Beef Ribeye Steak Vacuum Packed |  | $3242.43 | 2026-11-30 |
 | Nongshim Shin Ramyun Korean Spicy Flavor Instant Noodle Soup 4 Units / 120 g | Nongshim | $42.95 | 2026-11-29 |
 | Small Red Potato 1.3 kg / 3 lb |  | $47.95 | 2026-11-28 |
 | Lettuce 2 Units |  | $21.95 | 2026-11-26 |
-| Demerara Gold Brown Sugar 5 kg / 11 lb | Demerara Gold | $53.95 | 2026-11-25 |
 | Pier 33 Coho Salmon Steak Frozen, Skin on 1 kg / 2.2 lb | Pier 33 | $219.95 | 2026-11-25 |
 | Chosen Foods Pure Avocado Oil 750 mL / 25.4 oz | Chosen Foods | $169.95 | 2026-11-25 |
 | Salmon Fillet with Skin on Boneless Skin Frozen Case |  | $1849.50 | 2026-11-25 |
-| Member's Selection Roasted Pork Ham Ready to Eat | Member's Selection | $103.95 | 2026-11-24 |
-| Member's Selection Freshly Prepared Tuna Salad Wraps 4 Units | Member's Selection | $64.95 | 2026-11-23 |
 
 ## New Products Added Today
 
 | Product | Brand | Price | Category |
 |---------|-------|-------|----------|
-| Natnatural Artisan Cranberry & Walnut Toasts and Date & Almond Toasts 2 Units / 160 g / 5.64 oz | Natnatural | $79.95 | G10D03 |
+| Sol-ti Organic Functional Turmeric Shot 12 Units / 59 g / 2.1 oz  | Sol–ti | $299.95 | G10D03 |
