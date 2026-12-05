@@ -184,23 +184,23 @@ This project has recently gained unexpected attention. It was created for person
 # PriceSmart Products Analysis Report
 
 ## Basic Analysis
-- **Total products scraped**: 1183
-- **Total value**: $129,546.06
-- **Average price**: $109.51
+- **Total products scraped**: 1184
+- **Total value**: $129,187.19
+- **Average price**: $109.11
 
 ## Database Changes
-- **New products added**: 0
+- **New products added**: 1
 - **Existing products updated**: 1183
-- **Price changes detected**: 36
-- **Stock/availability changes**: 25
+- **Price changes detected**: 32
+- **Stock/availability changes**: 8
 - **Discontinued products**: 1
 
 ## Top 5 Brands
 
 | Brand | Count |
 |-------|-------|
-| Member's Selection | 178 |
-|  | 152 |
+| Member's Selection | 179 |
+|  | 151 |
 | Swiss | 15 |
 | Badia | 14 |
 | Kirkland Signature | 12 |
@@ -214,40 +214,40 @@ This project has recently gained unexpected attention. It was created for person
 | Member’s Selection Variety Freshly Baked Cookies 18 Units | Member's Selection | $74.95 | true |
 | Mission Carb Balance Flour Tortillas 680 g / 1.5 lb | Mission | $84.95 | true |
 | Bombolo Biscotti Decorated Christmas Cookies | Bombolo Biscotti | $75.95 | true |
-| Member’s Selection Freshly Baked Chocolate Cookies 18 Units | Member's Selection | $74.95 | true |
-| Rainbow Organic Lentils 2.27 kg / 5 lb | Rainbow | $21.95 | true |
 | POM Peach Passion White Tea 1.4 L / 48 oz | POM | $59.95 | true |
+| Rainbow Organic Lentils 2.27 kg / 5 lb | Rainbow | $21.95 | true |
+| Member’s Selection Freshly Baked Chocolate Cookies 18 Units | Member's Selection | $74.95 | true |
+| Roma Assorted Pasta Tagliatelle, Angel Hair, and Jumbo Shells 3 Units / 250 g | Roma | $29.95 | true |
 | Nongshim Shin Ramyun Korean Spicy Instant Noodle Soup 8 Units / 120 g / 4.23 oz | Nongshim | $74.95 | true |
-| Rainbow Chickpeas 2.2 kg / 5 lb | Rainbow | $21.95 | true |
 
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1135
-- **Price increases**: 519
-- **Price decreases**: 573
-- **Average increase**: 8.4%
-- **Average decrease**: -5.8%
+- **Total price changes**: 1168
+- **Price increases**: 536
+- **Price decreases**: 588
+- **Average increase**: 8.1%
+- **Average decrease**: -6.2%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Cadbury Delicious Milk Chocolate Bar 180 g       | $57.95 | $58.95 | $+1.00 | +1.7% | Increase |
-| Member's Selection Ready-to-Eat Barbecue Flavored Chicken Wings | $162.94 | $162.66 | $-0.28 | -0.2% | Decrease |
-| Chilled Boneless Beef Eye of Round Steak Tray Pack | $184.34 | $185.15 | $+0.81 | +0.4% | Increase |
-| Papaya | $36.21 | $36.37 | $+0.16 | +0.4% | Increase |
-| Member's Selection Frozen Boneless Pork Loin Roast Tray | $89.59 | $89.70 | $+0.11 | +0.1% | Increase |
-| Gomi Boom Eye-Shaped Watermelon-flavored Gummies 1.2 kg | $118.70 | $59.70 | $-59.00 | -49.7% | Decrease |
-| Frozen Skinless Boneless Beef Shoulder Clod Steaks Tray | $118.79 | $118.42 | $-0.37 | -0.3% | Decrease |
-| Frozen Lamb Leg Whole Vacuum Packed | $391.83 | $395.57 | $+3.74 | +1.0% | Increase |
-| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $153.21 | $152.51 | $-0.70 | -0.5% | Decrease |
-| Member's Selection Frozen Boneless Pork Butt Stew Tray | $77.65 | $77.53 | $-0.12 | -0.2% | Decrease |
-| Cauliflower 1 Unit | $67.95 | $69.95 | $+2.00 | +2.9% | Increase |
-| Froot Loops Chocolate Flavored Cereal 878 g / 31 oz | $95.95 | $39.70 | $-56.25 | -58.6% | Decrease |
-| Fresh Ground Chicken Meat Bag | $307.78 | $307.66 | $-0.12 | -0.0% | Decrease |
-| Member's Selection Frozen Lamb Neck, Bone in, skinless, Tray | $92.33 | $92.47 | $+0.14 | +0.2% | Increase |
-| Fresh Chicken Mixed Parts Tray | $79.52 | $79.42 | $-0.10 | -0.1% | Decrease |
+| Ruffles Original Potato Chips with Classic Salty Flavor 425.2 g / 15 oz | $0.00 | $59.95 | $+59.95 | +100.0% | New |
+| Frozen Pork Belly Skin On Sliced Tray  | $102.93 | $103.17 | $+0.24 | +0.2% | Increase |
+| Chilled Boneless Beef Eye of Round Steak Tray Pack | $185.15 | $185.42 | $+0.27 | +0.1% | Increase |
+| Member's Selection Frozen Boneless Pork Loin Roast Tray | $89.70 | $90.02 | $+0.32 | +0.4% | Increase |
+| Frozen Sliced Turkey Wings, Bag | $159.80 | $160.37 | $+0.57 | +0.4% | Increase |
+| Flavorite Cassatta Ice Cream 2.3 L / 77.7 oz | $59.95 | $14.95 | $-45.00 | -75.1% | Decrease |
+| Frozen Beef Feet | $97.04 | $97.94 | $+0.90 | +0.9% | Increase |
+| Member's Selection Frozen Bone-In Lamb Shoulder Round Tray | $134.95 | $135.34 | $+0.39 | +0.3% | Increase |
+| Trolli Multi Mix Assorted Gummies 2 Units / 500 g | $103.70 | $79.70 | $-24.00 | -23.1% | Decrease |
+| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $152.51 | $151.47 | $-1.04 | -0.7% | Decrease |
+| Ribeye Choice Fillet Fresh Tray | $374.54 | $382.59 | $+8.05 | +2.1% | Increase |
+| Chief Ground Split Peas for Soups and Dhal 1.2 kg | $32.70 | $24.70 | $-8.00 | -24.5% | Decrease |
+| Fresh Chicken Thighs Boneless Tray | $89.76 | $90.02 | $+0.26 | +0.3% | Increase |
+| Member's Selection Frozen Boneless Pork Butt Stew Tray | $77.53 | $77.41 | $-0.12 | -0.2% | Decrease |
+| Fresh Chicken Mixed Parts Tray | $79.42 | $79.32 | $-0.10 | -0.1% | Decrease |
 
 ## Biggest Price Increases (All Time)
 
@@ -277,12 +277,13 @@ This project has recently gained unexpected attention. It was created for person
 | Belgioioso Fresh Mozzarella Snack Cheese 18 Units / 28 g / 1 oz | $89.95 | $19.70 | -78.1% |
 | Belgioioso Fresh Mozzarella Snack Cheese 18 Units / 28 g / 1 oz | $89.95 | $19.70 | -78.1% |
 | Belgioioso Fresh Mozzarella Cheese Pearls 2 Units / 225 g / 8 oz | $59.95 | $14.70 | -75.5% |
-| Smithfield Smoked and Caramelized Pork Shoulder Cubes 453 g / 1 lb | $177.95 | $44.70 | -74.9% |
+| Flavorite Cassatta Ice Cream 2.3 L / 77.7 oz | $59.95 | $14.95 | -75.1% |
 
 ## Recently Discontinued Products
 
 | Product | Brand | Last Known Price | Discontinued Date |
 |---------|-------|------------------|-------------------|
+| Frozen Lamb Leg Whole Vacuum Packed |  | $395.57 | 2026-12-04 |
 | Corn Pops Sweet Crunchy Corn Cereal 935 g / 33 oz | Corn Pops | $70.95 | 2026-12-03 |
 | Chung Chun Panko Style Bread Crumbs 900 g / 31.74 oz | Chung Chun | $47.95 | 2026-12-02 |
 | Toppers Snacks Assorted Snacks Family Size Pack 30 Units | Toppers | $34.95 | 2026-12-02 |
@@ -292,7 +293,9 @@ This project has recently gained unexpected attention. It was created for person
 | Pier 33 Coho Salmon Steak Frozen, Skin on 1 kg / 2.2 lb | Pier 33 | $219.95 | 2026-11-25 |
 | Chosen Foods Pure Avocado Oil 750 mL / 25.4 oz | Chosen Foods | $169.95 | 2026-11-25 |
 | Salmon Fillet with Skin on Boneless Skin Frozen Case |  | $1849.50 | 2026-11-25 |
-| Member's Selection Roasted Pork Ham Ready to Eat | Member's Selection | $103.95 | 2026-11-24 |
 
 ## New Products Added Today
-No new products added today.
+
+| Product | Brand | Price | Category |
+|---------|-------|-------|----------|
+| Ruffles Original Potato Chips with Classic Salty Flavor 425.2 g / 15 oz | Ruffles | $59.95 | G10D03 |
