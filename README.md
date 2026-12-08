@@ -184,16 +184,16 @@ This project has recently gained unexpected attention. It was created for person
 # PriceSmart Products Analysis Report
 
 ## Basic Analysis
-- **Total products scraped**: 1186
-- **Total value**: $128,745.84
-- **Average price**: $108.55
+- **Total products scraped**: 1189
+- **Total value**: $128,980.18
+- **Average price**: $108.48
 
 ## Database Changes
 - **New products added**: 1
-- **Existing products updated**: 1185
-- **Price changes detected**: 25
+- **Existing products updated**: 1188
+- **Price changes detected**: 24
 - **Stock/availability changes**: 14
-- **Discontinued products**: 3
+- **Discontinued products**: 0
 
 ## Top 5 Brands
 
@@ -218,36 +218,36 @@ This project has recently gained unexpected attention. It was created for person
 | Roma Assorted Pasta Tagliatelle, Angel Hair, and Jumbo Shells 3 Units / 250 g | Roma | $29.95 | true |
 | Rainbow Organic Lentils 2.27 kg / 5 lb | Rainbow | $21.95 | true |
 | Rainbow Red Beans Organic Legumes 2.27 kg / 5 lb | Rainbow | $52.95 | true |
-| Rainbow Chickpeas 2.2 kg / 5 lb | Rainbow | $21.95 | true |
+| Nongshim Shin Ramyun Korean Spicy Instant Noodle Soup 8 Units / 120 g / 4.23 oz | Nongshim | $74.95 | true |
 
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1107
-- **Price increases**: 508
-- **Price decreases**: 558
-- **Average increase**: 8.1%
-- **Average decrease**: -5.9%
+- **Total price changes**: 1117
+- **Price increases**: 515
+- **Price decreases**: 560
+- **Average increase**: 8.6%
+- **Average decrease**: -6.1%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Fine Choice Fresh Chicken Thighs | $0.00 | $76.42 | $+76.42 | +100.0% | New |
-| Pork Belly with Skin Frozen Vacuum Packaged | $254.51 | $257.99 | $+3.48 | +1.4% | Increase |
-| Frozen Beef Feet  | $123.27 | $124.23 | $+0.96 | +0.8% | Increase |
-| Frozen Pork Belly Skin On Sliced Tray  | $103.17 | $102.19 | $-0.98 | -0.9% | Decrease |
-| Chilled Boneless Beef Eye of Round Steak Tray Pack | $185.42 | $185.15 | $-0.27 | -0.1% | Decrease |
-| Member's Selection Frozen Boneless Pork Loin Roast Tray | $90.02 | $91.60 | $+1.58 | +1.8% | Increase |
-| Member's Selection Ready-to-Eat Barbecue Flavored Chicken Wings | $162.66 | $162.94 | $+0.28 | +0.2% | Increase |
-| Frozen Lamb Shoulder Case | $1274.44 | $1272.25 | $-2.19 | -0.2% | Decrease |
-| Frozen Sliced Turkey Wings, Bag | $160.37 | $159.80 | $-0.57 | -0.4% | Decrease |
-| Frozen Skinless Boneless Beef Shoulder Clod Steaks Tray | $118.60 | $118.79 | $+0.19 | +0.2% | Increase |
-| Fresh Chicken Mixed Parts Tray | $79.42 | $79.32 | $-0.10 | -0.1% | Decrease |
-| Fresh Chicken Thighs Boneless Tray | $90.02 | $90.28 | $+0.26 | +0.3% | Increase |
-| General Mills Triple Chex Cereal Mix 1.53 kg / 3 lb | $86.95 | $94.95 | $+8.00 | +9.2% | Increase |
-| Member's Selection Frozen Bone-In Pork Shoulder Picnic Stew, Tray | $63.44 | $63.54 | $+0.10 | +0.2% | Increase |
-| Fresh Beef Striploin Steak Tray | $192.12 | $193.95 | $+1.83 | +1.0% | Increase |
+| Frozen Imported Pork Leg Slices | $90.98 | $91.68 | $+0.70 | +0.8% | Increase |
+| Member's Selection Frozen Boneless Pork Loin Roast Tray | $91.60 | $91.92 | $+0.32 | +0.3% | Increase |
+| Frozen Lamb Shoulder Case | $1272.25 | $1274.44 | $+2.19 | +0.2% | Increase |
+| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $151.12 | $149.21 | $-1.91 | -1.3% | Decrease |
+| Tropical Frying Cheese 907 g / 32 oz | $92.95 | $9.70 | $-83.25 | -89.6% | Decrease |
+| Member's Selection Frozen Bone-In Lamb Shoulder Round Tray | $135.73 | $135.54 | $-0.19 | -0.1% | Decrease |
+| Froot Loops Chocolate Flavored Cereal 878 g / 31 oz | $39.70 | $24.10 | $-15.60 | -39.3% | Decrease |
+| Fresh Beef Striploin Steak Tray | $193.95 | $194.56 | $+0.61 | +0.3% | Increase |
+| Nutrina Chilled Whole Chicken Bag | $354.61 | $353.59 | $-1.02 | -0.3% | Decrease |
+| Frozen Lamb Shoulder Chops Tray | $127.34 | $127.53 | $+0.19 | +0.1% | Increase |
+| Member's Selection Frozen Bone-In Pork Shoulder Picnic Stew, Tray | $63.54 | $63.44 | $-0.10 | -0.2% | Decrease |
+| Frozen Whole Boneless Pork Tenderloin Vacuum Packaged | $78.41 | $78.55 | $+0.14 | +0.2% | Increase |
+| Mowi Sweet Frozen Bourbon Salmon Portions 710 g / 1.56 lb | $197.95 | $249.95 | $+52.00 | +26.3% | Increase |
+| Pimento Peppers 40 Units | $19.95 | $24.95 | $+5.00 | +25.1% | Increase |
+| Frozen Bone-In Pork Spare Rib Vacuum Packaged | $156.01 | $154.84 | $-1.17 | -0.7% | Decrease |
 
 ## Biggest Price Increases (All Time)
 
@@ -269,6 +269,7 @@ This project has recently gained unexpected attention. It was created for person
 | Product | Old Price | New Price | % Decrease |
 |---------|-----------|-----------|------------|
 | Hunt's Diced Tomatoes 8 Units / 411 g / 14.25 oz | $1999.00 | $104.95 | -94.7% |
+| Tropical Frying Cheese 907 g / 32 oz | $92.95 | $9.70 | -89.6% |
 | Quantum Energy Bars Cookie Dough Flavor with Chocolate Chips and Peanut Butter with Dark Chocolate 16 Units / 48 g / 1.7 oz | $79.70 | $10.70 | -86.6% |
 | Member's Selection Premium Carved Cooked Ham with Natural Juices 2 Units / 340 g / 12 oz  | $69.95 | $9.70 | -86.1% |
 | Belgioioso Fresh Mozzarella Cheese Pearls 2 Units / 225 g / 8 oz | $57.95 | $9.70 | -83.3% |
@@ -277,7 +278,6 @@ This project has recently gained unexpected attention. It was created for person
 | Belgioioso Fresh Mozzarella Snack Cheese 18 Units / 28 g / 1 oz | $89.95 | $19.70 | -78.1% |
 | Belgioioso Fresh Mozzarella Snack Cheese 18 Units / 28 g / 1 oz | $89.95 | $19.70 | -78.1% |
 | Belgioioso Fresh Mozzarella Cheese Pearls 2 Units / 225 g / 8 oz | $59.95 | $14.70 | -75.5% |
-| Flavorite Cassatta Ice Cream 2.3 L / 77.7 oz | $59.95 | $14.95 | -75.1% |
 
 ## Recently Discontinued Products
 
@@ -298,4 +298,4 @@ This project has recently gained unexpected attention. It was created for person
 
 | Product | Brand | Price | Category |
 |---------|-------|-------|----------|
-| Fine Choice Fresh Chicken Thighs | Fine Choice | $76.42 | G10D03 |
+| Terra Delyssa Extra Virgin Olive Oil 750 mL / 25.4 oz | Terra Delyssa | $58.95 | G10D03 |
