@@ -184,15 +184,15 @@ This project has recently gained unexpected attention. It was created for person
 # PriceSmart Products Analysis Report
 
 ## Basic Analysis
-- **Total products scraped**: 1189
-- **Total value**: $129,576.16
-- **Average price**: $108.98
+- **Total products scraped**: 1191
+- **Total value**: $129,686.35
+- **Average price**: $108.89
 
 ## Database Changes
-- **New products added**: 0
+- **New products added**: 2
 - **Existing products updated**: 1189
-- **Price changes detected**: 39
-- **Stock/availability changes**: 11
+- **Price changes detected**: 64
+- **Stock/availability changes**: 19
 - **Discontinued products**: 1
 
 ## Top 5 Brands
@@ -223,31 +223,31 @@ This project has recently gained unexpected attention. It was created for person
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1124
-- **Price increases**: 512
-- **Price decreases**: 570
-- **Average increase**: 10.6%
+- **Total price changes**: 1171
+- **Price increases**: 550
+- **Price decreases**: 578
+- **Average increase**: 10.3%
 - **Average decrease**: -6.2%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Fine Choice Fresh Chicken Thighs | $76.42 | $76.92 | $+0.50 | +0.7% | Increase |
-| Frozen Beef Feet  | $124.23 | $124.37 | $+0.14 | +0.1% | Increase |
-| Frozen Sliced Turkey Wings, Bag | $159.80 | $159.35 | $-0.45 | -0.3% | Decrease |
-| Member's Selection Frozen Boneless Pork Loin Roast Tray | $91.92 | $92.34 | $+0.42 | +0.5% | Increase |
-| Member's Selection Ready-to-Eat Barbecue Flavored Chicken Wings | $162.94 | $162.66 | $-0.28 | -0.2% | Decrease |
-| Papaya | $36.37 | $36.27 | $-0.10 | -0.3% | Decrease |
-| Frozen Skinless Boneless Beef Shoulder Clod Steaks Tray | $118.79 | $118.60 | $-0.19 | -0.2% | Decrease |
-| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $149.21 | $148.51 | $-0.70 | -0.5% | Decrease |
-| Member's Selection Frozen Lamb Neck, Bone in, skinless, Tray | $92.47 | $92.33 | $-0.14 | -0.2% | Decrease |
-| Tropical Frying Cheese 907 g / 32 oz | $9.70 | $92.95 | $+83.25 | +858.2% | Increase |
-| Fresh Chicken Thighs Boneless Tray | $90.28 | $90.41 | $+0.13 | +0.1% | Increase |
-| Member's Selection Frozen Bone-In Lamb Shoulder Round Tray | $135.54 | $135.34 | $-0.20 | -0.1% | Decrease |
-| Fresh Beef Striploin Steak Tray | $194.56 | $193.95 | $-0.61 | -0.3% | Decrease |
-| Member's Selection Chilled Boneless Beef Eye of Round Roast, Tray | $221.76 | $223.09 | $+1.33 | +0.6% | Increase |
-| Table Foods Stuffed Peppers Variety 504 g / 18 oz | $114.95 | $69.70 | $-45.25 | -39.4% | Decrease |
+| Gwaltney Chicken Bologna 2 Units / 567 g | $63.95 | $64.95 | $+1.00 | +1.6% | Increase |
+| Fresh Seasoned BBQ Chicken Quarters Bag | $90.52 | $90.75 | $+0.23 | +0.3% | Increase |
+| Member's Selection Crinkle Cut Fry 2.5 kg / 5.5 lb | $36.95 | $37.95 | $+1.00 | +2.7% | Increase |
+| Dilmah Christmas Black Tea Gift Set with Assorted Flavors 40 Units / 2 g | $0.00 | $84.95 | $+84.95 | +100.0% | New |
+| Frozen Bone-In Goat Carcass Case | $998.32 | $1223.13 | $+224.81 | +22.5% | Increase |
+| Frozen Imported Pork Leg Slices | $91.68 | $91.91 | $+0.23 | +0.3% | Increase |
+| Frozen Bone-In Smoked Pork Loin, Vacuum Packaged, Whole Piece | $75.22 | $76.61 | $+1.39 | +1.8% | Increase |
+| Fine Choice Fresh Chicken Thighs | $76.92 | $77.67 | $+0.75 | +1.0% | Increase |
+| Frozen Sliced Turkey Drumsticks | $140.66 | $140.86 | $+0.20 | +0.1% | Increase |
+| Fresh Beef Ribeye Steak Vacuum Packed | $3242.43 | $3284.01 | $+41.58 | +1.3% | Increase |
+| Member's Selection Frozen Boneless Pork Loin Roast Tray | $92.34 | $92.66 | $+0.32 | +0.3% | Increase |
+| Ribeye Choice Fillet Fresh Tray | $382.59 | $377.06 | $-5.53 | -1.4% | Decrease |
+| Fresh Chicken Mixed Parts Tray | $79.32 | $79.42 | $+0.10 | +0.1% | Increase |
+| Member's Selection Frozen Lamb Neck, Bone in, skinless, Tray | $92.33 | $92.47 | $+0.14 | +0.2% | Increase |
+| Fresh Whole Chicken for Frying Bag | $295.36 | $294.69 | $-0.67 | -0.2% | Decrease |
 
 ## Biggest Price Increases (All Time)
 
@@ -283,6 +283,7 @@ This project has recently gained unexpected attention. It was created for person
 
 | Product | Brand | Last Known Price | Discontinued Date |
 |---------|-------|------------------|-------------------|
+| Member's Selection Extra Virgin Olive Oil 8 Units / 750 mL / 25.3 oz | Member's Selection | $419.95 | 2026-12-09 |
 | Samyang Spicy Chicken-Flavored Ramen with Cheese Sauce 5 Units / 140 g | Samyang | $74.95 | 2026-12-08 |
 | Sambazon Acai Bowl 6 Units / 167 g / 5.9 oz | Sambazon | $174.95 | 2026-12-06 |
 | Frozen Lamb Leg Whole Boneless Tray Pack |  | $319.88 | 2026-12-06 |
@@ -292,7 +293,10 @@ This project has recently gained unexpected attention. It was created for person
 | Corn Pops Sweet Crunchy Corn Cereal 935 g / 33 oz | Corn Pops | $70.95 | 2026-12-03 |
 | Chung Chun Panko Style Bread Crumbs 900 g / 31.74 oz | Chung Chun | $47.95 | 2026-12-02 |
 | Toppers Snacks Assorted Snacks Family Size Pack 30 Units | Toppers | $34.95 | 2026-12-02 |
-| El Exquisito Sabor Traditional Tiramisu with Ladyfingers and Mascarpone | El Exquisito Sabor | $25.70 | 2026-12-02 |
 
 ## New Products Added Today
-No new products added today.
+
+| Product | Brand | Price | Category |
+|---------|-------|-------|----------|
+| Dilmah Christmas Black Tea Gift Set with Assorted Flavors 40 Units / 2 g | Dilmah | $84.95 | G10D03 |
+| Country Crock Plant Butter with Olive Oil 8 Units / 113.4 g / 4 oz | Country Crock | $99.95 | G10D03 |
