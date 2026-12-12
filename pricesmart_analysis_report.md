@@ -1,22 +1,22 @@
 # PriceSmart Products Analysis Report
 
 ## Basic Analysis
-- **Total products scraped**: 1191
-- **Total value**: $129,686.35
-- **Average price**: $108.89
+- **Total products scraped**: 1190
+- **Total value**: $129,261.32
+- **Average price**: $108.62
 
 ## Database Changes
-- **New products added**: 2
+- **New products added**: 1
 - **Existing products updated**: 1189
-- **Price changes detected**: 64
-- **Stock/availability changes**: 19
-- **Discontinued products**: 1
+- **Price changes detected**: 45
+- **Stock/availability changes**: 25
+- **Discontinued products**: 2
 
 ## Top 5 Brands
 
 | Brand | Count |
 |-------|-------|
-| Member's Selection | 179 |
+| Member's Selection | 178 |
 |  | 150 |
 | Swiss | 15 |
 | Badia | 14 |
@@ -40,31 +40,31 @@
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1171
-- **Price increases**: 550
-- **Price decreases**: 578
-- **Average increase**: 10.3%
-- **Average decrease**: -6.2%
+- **Total price changes**: 1196
+- **Price increases**: 564
+- **Price decreases**: 590
+- **Average increase**: 10.0%
+- **Average decrease**: -6.4%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Gwaltney Chicken Bologna 2 Units / 567 g | $63.95 | $64.95 | $+1.00 | +1.6% | Increase |
-| Fresh Seasoned BBQ Chicken Quarters Bag | $90.52 | $90.75 | $+0.23 | +0.3% | Increase |
-| Member's Selection Crinkle Cut Fry 2.5 kg / 5.5 lb | $36.95 | $37.95 | $+1.00 | +2.7% | Increase |
-| Dilmah Christmas Black Tea Gift Set with Assorted Flavors 40 Units / 2 g | $0.00 | $84.95 | $+84.95 | +100.0% | New |
-| Frozen Bone-In Goat Carcass Case | $998.32 | $1223.13 | $+224.81 | +22.5% | Increase |
-| Frozen Imported Pork Leg Slices | $91.68 | $91.91 | $+0.23 | +0.3% | Increase |
-| Frozen Bone-In Smoked Pork Loin, Vacuum Packaged, Whole Piece | $75.22 | $76.61 | $+1.39 | +1.8% | Increase |
-| Fine Choice Fresh Chicken Thighs | $76.92 | $77.67 | $+0.75 | +1.0% | Increase |
-| Frozen Sliced Turkey Drumsticks | $140.66 | $140.86 | $+0.20 | +0.1% | Increase |
-| Fresh Beef Ribeye Steak Vacuum Packed | $3242.43 | $3284.01 | $+41.58 | +1.3% | Increase |
-| Member's Selection Frozen Boneless Pork Loin Roast Tray | $92.34 | $92.66 | $+0.32 | +0.3% | Increase |
-| Ribeye Choice Fillet Fresh Tray | $382.59 | $377.06 | $-5.53 | -1.4% | Decrease |
-| Fresh Chicken Mixed Parts Tray | $79.32 | $79.42 | $+0.10 | +0.1% | Increase |
-| Member's Selection Frozen Lamb Neck, Bone in, skinless, Tray | $92.33 | $92.47 | $+0.14 | +0.2% | Increase |
-| Fresh Whole Chicken for Frying Bag | $295.36 | $294.69 | $-0.67 | -0.2% | Decrease |
+| Froot Loops Chocolate Flavored Cereal 878 g / 31 oz | $39.70 | $24.10 | $-15.60 | -39.3% | Decrease |
+| Par Excellence 100% Refined Soybean Oil for Cooking and Frying 8.6 L | $129.95 | $136.95 | $+7.00 | +5.4% | Increase |
+| Sunshine Snacks Assorted Flavors Crunchy Popcorn 12 Units | $0.00 | $54.95 | $+54.95 | +100.0% | New |
+| Fine Choice Fresh Chicken Thighs | $77.67 | $78.17 | $+0.50 | +0.6% | Increase |
+| Frozen Sliced Turkey Wings, Bag | $159.35 | $159.57 | $+0.22 | +0.1% | Increase |
+| Frozen Lamb Shoulder Case | $1274.44 | $1279.54 | $+5.10 | +0.4% | Increase |
+| Mini Sweet Peppers 454 g / 1 lb | $69.95 | $59.95 | $-10.00 | -14.3% | Decrease |
+| Frozen Sliced Turkey Drumsticks | $140.86 | $141.06 | $+0.20 | +0.1% | Increase |
+| Member's Selection Frozen Boneless Pork Loin Roast Tray | $92.66 | $93.09 | $+0.43 | +0.5% | Increase |
+| Papaya | $36.27 | $36.24 | $-0.03 | -0.1% | Decrease |
+| Frozen Skinless Boneless Beef Shoulder Clod Steaks Tray | $118.60 | $118.42 | $-0.18 | -0.2% | Decrease |
+| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $148.51 | $147.99 | $-0.52 | -0.4% | Decrease |
+| Member's Selection Frozen Lamb Neck, Bone in, skinless, Tray | $92.47 | $92.61 | $+0.14 | +0.2% | Increase |
+| Fresh Chicken Mixed Parts Tray | $79.42 | $79.32 | $-0.10 | -0.1% | Decrease |
+| Fresh Chicken Thighs Boneless Tray | $90.41 | $90.54 | $+0.13 | +0.1% | Increase |
 
 ## Biggest Price Increases (All Time)
 
@@ -100,6 +100,8 @@
 
 | Product | Brand | Last Known Price | Discontinued Date |
 |---------|-------|------------------|-------------------|
+| Reny Picot Slicing Brie Cheese 454 g / 1 lb | Reny Picot | $76.95 | 2026-12-11 |
+| Member's Selection Assorted Flavor Freshly Baked Cookies 144 Units | Member's Selection | $254.95 | 2026-12-11 |
 | Member's Selection Extra Virgin Olive Oil 8 Units / 750 mL / 25.3 oz | Member's Selection | $419.95 | 2026-12-09 |
 | Samyang Spicy Chicken-Flavored Ramen with Cheese Sauce 5 Units / 140 g | Samyang | $74.95 | 2026-12-08 |
 | Sambazon Acai Bowl 6 Units / 167 g / 5.9 oz | Sambazon | $174.95 | 2026-12-06 |
@@ -108,12 +110,9 @@
 | O' Tasty Vegetable and Pork Potsticker 907 g / 2 lb | O'tasty | $102.95 | 2026-12-05 |
 | Frozen Lamb Leg Whole Vacuum Packed |  | $395.57 | 2026-12-04 |
 | Corn Pops Sweet Crunchy Corn Cereal 935 g / 33 oz | Corn Pops | $70.95 | 2026-12-03 |
-| Chung Chun Panko Style Bread Crumbs 900 g / 31.74 oz | Chung Chun | $47.95 | 2026-12-02 |
-| Toppers Snacks Assorted Snacks Family Size Pack 30 Units | Toppers | $34.95 | 2026-12-02 |
 
 ## New Products Added Today
 
 | Product | Brand | Price | Category |
 |---------|-------|-------|----------|
-| Dilmah Christmas Black Tea Gift Set with Assorted Flavors 40 Units / 2 g | Dilmah | $84.95 | G10D03 |
-| Country Crock Plant Butter with Olive Oil 8 Units / 113.4 g / 4 oz | Country Crock | $99.95 | G10D03 |
+| Sunshine Snacks Assorted Flavors Crunchy Popcorn 12 Units | Sunshine Snacks | $54.95 | G10D03 |
