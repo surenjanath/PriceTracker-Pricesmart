@@ -1,15 +1,15 @@
 # PriceSmart Products Analysis Report
 
 ## Basic Analysis
-- **Total products scraped**: 1191
-- **Total value**: $129,346.70
-- **Average price**: $108.60
+- **Total products scraped**: 1193
+- **Total value**: $129,782.86
+- **Average price**: $108.79
 
 ## Database Changes
-- **New products added**: 1
-- **Existing products updated**: 1190
-- **Price changes detected**: 35
-- **Stock/availability changes**: 12
+- **New products added**: 0
+- **Existing products updated**: 1193
+- **Price changes detected**: 30
+- **Stock/availability changes**: 3
 - **Discontinued products**: 0
 
 ## Top 5 Brands
@@ -17,7 +17,7 @@
 | Brand | Count |
 |-------|-------|
 | Member's Selection | 178 |
-|  | 150 |
+|  | 151 |
 | Swiss | 15 |
 | Badia | 14 |
 | Karibbean Flavours | 12 |
@@ -40,31 +40,31 @@
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1180
-- **Price increases**: 540
-- **Price decreases**: 598
-- **Average increase**: 10.5%
+- **Total price changes**: 1168
+- **Price increases**: 537
+- **Price decreases**: 593
+- **Average increase**: 10.6%
 - **Average decrease**: -6.4%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Froot Loops Chocolate Flavored Cereal 878 g / 31 oz | $24.10 | $95.95 | $+71.85 | +298.1% | Increase |
-| Sunshine Snacks Olé Assorted Corn Snacks 12 Units / 43 g / 1.52 oz | $0.00 | $54.95 | $+54.95 | +100.0% | New |
-| Frozen Imported Pork Leg Slices | $91.91 | $92.72 | $+0.81 | +0.9% | Increase |
-| Frozen Beef Feet  | $124.37 | $124.96 | $+0.59 | +0.5% | Increase |
-| Frozen Pork Belly Skin On Sliced Tray  | $102.19 | $101.46 | $-0.73 | -0.7% | Decrease |
-| Chilled Boneless Beef Eye of Round Steak Tray Pack | $185.15 | $184.34 | $-0.81 | -0.4% | Decrease |
-| Frozen Sliced Turkey Wings, Bag | $159.57 | $158.55 | $-1.02 | -0.6% | Decrease |
-| Member's Selection Frozen Boneless Pork Loin Roast Tray | $93.09 | $93.72 | $+0.63 | +0.7% | Increase |
-| Fresh Squash 2 Units | $27.95 | $29.95 | $+2.00 | +7.2% | Increase |
-| Frozen Sliced Baby Back Ribs | $160.04 | $168.92 | $+8.88 | +5.5% | Increase |
-| Fresh Beef Striploin Steak Tray | $194.56 | $195.17 | $+0.61 | +0.3% | Increase |
-| Member's Selection Frozen Lamb Neck, Bone in, skinless, Tray | $92.61 | $92.75 | $+0.14 | +0.2% | Increase |
-| Fresh Chicken Mixed Parts Tray | $79.32 | $79.22 | $-0.10 | -0.1% | Decrease |
-| Member's Selection Chilled Boneless Beef Eye of Round Roast, Tray | $223.09 | $223.62 | $+0.53 | +0.2% | Increase |
-| Fresh Whole Chicken for Frying Bag | $294.35 | $294.18 | $-0.17 | -0.1% | Decrease |
+| Frozen Imported Pork Leg Slices | $92.72 | $92.60 | $-0.12 | -0.1% | Decrease |
+| Frozen Beef Feet  | $124.96 | $125.26 | $+0.30 | +0.2% | Increase |
+| Frozen Lamb Shoulder Case | $1279.54 | $1295.59 | $+16.05 | +1.3% | Increase |
+| Member's Selection Frozen Boneless Pork Loin Roast Tray | $93.72 | $93.83 | $+0.11 | +0.1% | Increase |
+| Member's Selection Chilled Chicken Liver, Tray Pack | $30.92 | $31.02 | $+0.10 | +0.3% | Increase |
+| Frozen Skinless Boneless Beef Shoulder Clod Steaks Tray | $118.42 | $118.23 | $-0.19 | -0.2% | Decrease |
+| Fresh Beef Striploin Steak Tray | $195.17 | $196.39 | $+1.22 | +0.6% | Increase |
+| Chilled Chicken Gizzard Tray Pack | $43.46 | $43.32 | $-0.14 | -0.3% | Decrease |
+| Fresh Chicken Thighs Boneless Tray | $90.54 | $90.67 | $+0.13 | +0.1% | Increase |
+| Fresh Whole Chicken for Frying Bag | $294.18 | $293.84 | $-0.34 | -0.1% | Decrease |
+| Member's Selection Frozen Skin On Boneless Trout Fillet Vacuum Packaged Bag | $234.67 | $231.69 | $-2.98 | -1.3% | Decrease |
+| Fresh Ground Chicken Meat Bag | $308.98 | $311.26 | $+2.28 | +0.7% | Increase |
+| Member's Selection Frozen Bone-In Lamb Shoulder Round Tray | $136.12 | $136.31 | $+0.19 | +0.1% | Increase |
+| Frozen Lamb Shoulder Chops Tray | $128.09 | $128.27 | $+0.18 | +0.1% | Increase |
+| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $147.47 | $146.08 | $-1.39 | -0.9% | Decrease |
 
 ## Biggest Price Increases (All Time)
 
@@ -112,8 +112,4 @@
 | Corn Pops Sweet Crunchy Corn Cereal 935 g / 33 oz | Corn Pops | $70.95 | 2026-12-03 |
 
 ## New Products Added Today
-
-| Product | Brand | Price | Category |
-|---------|-------|-------|----------|
-| Sunshine Snacks Olé Assorted Corn Snacks 12 Units / 43 g / 1.52 oz | Sunshine | $54.95 | G10D03 |
-| Sunshine Snacks Assorted Flavors Crunchy Popcorn 12 Units | Sunshine Snacks | $54.95 | G10D03 |
+No new products added today.
