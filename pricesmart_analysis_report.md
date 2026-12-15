@@ -2,15 +2,15 @@
 
 ## Basic Analysis
 - **Total products scraped**: 1193
-- **Total value**: $129,782.86
-- **Average price**: $108.79
+- **Total value**: $130,562.78
+- **Average price**: $109.44
 
 ## Database Changes
-- **New products added**: 0
-- **Existing products updated**: 1193
-- **Price changes detected**: 30
-- **Stock/availability changes**: 3
-- **Discontinued products**: 0
+- **New products added**: 1
+- **Existing products updated**: 1192
+- **Price changes detected**: 58
+- **Stock/availability changes**: 26
+- **Discontinued products**: 1
 
 ## Top 5 Brands
 
@@ -40,31 +40,31 @@
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1168
-- **Price increases**: 537
-- **Price decreases**: 593
+- **Total price changes**: 1200
+- **Price increases**: 563
+- **Price decreases**: 602
 - **Average increase**: 10.6%
-- **Average decrease**: -6.4%
+- **Average decrease**: -6.5%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Frozen Imported Pork Leg Slices | $92.72 | $92.60 | $-0.12 | -0.1% | Decrease |
-| Frozen Beef Feet  | $124.96 | $125.26 | $+0.30 | +0.2% | Increase |
-| Frozen Lamb Shoulder Case | $1279.54 | $1295.59 | $+16.05 | +1.3% | Increase |
-| Member's Selection Frozen Boneless Pork Loin Roast Tray | $93.72 | $93.83 | $+0.11 | +0.1% | Increase |
-| Member's Selection Chilled Chicken Liver, Tray Pack | $30.92 | $31.02 | $+0.10 | +0.3% | Increase |
-| Frozen Skinless Boneless Beef Shoulder Clod Steaks Tray | $118.42 | $118.23 | $-0.19 | -0.2% | Decrease |
-| Fresh Beef Striploin Steak Tray | $195.17 | $196.39 | $+1.22 | +0.6% | Increase |
-| Chilled Chicken Gizzard Tray Pack | $43.46 | $43.32 | $-0.14 | -0.3% | Decrease |
-| Fresh Chicken Thighs Boneless Tray | $90.54 | $90.67 | $+0.13 | +0.1% | Increase |
-| Fresh Whole Chicken for Frying Bag | $294.18 | $293.84 | $-0.34 | -0.1% | Decrease |
-| Member's Selection Frozen Skin On Boneless Trout Fillet Vacuum Packaged Bag | $234.67 | $231.69 | $-2.98 | -1.3% | Decrease |
-| Fresh Ground Chicken Meat Bag | $308.98 | $311.26 | $+2.28 | +0.7% | Increase |
-| Member's Selection Frozen Bone-In Lamb Shoulder Round Tray | $136.12 | $136.31 | $+0.19 | +0.1% | Increase |
-| Frozen Lamb Shoulder Chops Tray | $128.09 | $128.27 | $+0.18 | +0.1% | Increase |
-| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $147.47 | $146.08 | $-1.39 | -0.9% | Decrease |
+| Fresh Seasoned BBQ Chicken Quarters Bag | $90.75 | $90.98 | $+0.23 | +0.3% | Increase |
+| Fresh Chicken Breast Boneless Skinless Tray | $137.17 | $136.72 | $-0.45 | -0.3% | Decrease |
+| Bigelow Vanilla Chai Tea 60 Bags / 139 g | $75.45 | $92.95 | $+17.50 | +23.2% | Increase |
+| Frozen Imported Pork Leg Slices | $92.60 | $92.95 | $+0.35 | +0.4% | Increase |
+| Fresh Beef Ribeye Steak Vacuum Packed | $3284.01 | $3325.58 | $+41.57 | +1.3% | Increase |
+| Papaya | $36.24 | $36.27 | $+0.03 | +0.1% | Increase |
+| Frozen Beef Feet | $97.04 | $97.28 | $+0.24 | +0.2% | Increase |
+| Marismas Garden Olives Mix 652 g / 23 oz | $0.00 | $29.70 | $+29.70 | +100.0% | New |
+| Member's Selection Ready-to-Eat Barbecue Flavored Chicken Wings | $162.66 | $162.09 | $-0.57 | -0.4% | Decrease |
+| Pork Belly with Skin Frozen Vacuum Packaged | $257.99 | $254.51 | $-3.48 | -1.3% | Decrease |
+| Member's Selection Frozen Boneless Pork Loin Roast Tray | $93.83 | $94.57 | $+0.74 | +0.8% | Increase |
+| Frozen Skinless Boneless Beef Shoulder Clod Steaks Tray | $118.23 | $118.42 | $+0.19 | +0.2% | Increase |
+| Ribeye Choice Fillet Fresh Tray | $377.06 | $381.25 | $+4.19 | +1.1% | Increase |
+| Member's Selection Frozen Lamb Neck, Bone in, skinless, Tray | $92.75 | $92.89 | $+0.14 | +0.2% | Increase |
+| Fresh Chicken Thighs Boneless Tray | $90.67 | $90.80 | $+0.13 | +0.1% | Increase |
 
 ## Biggest Price Increases (All Time)
 
@@ -100,6 +100,7 @@
 
 | Product | Brand | Last Known Price | Discontinued Date |
 |---------|-------|------------------|-------------------|
+| Flavorite Cassatta Ice Cream 2.3 L / 77.7 oz | Flavorite | $14.95 | 2026-12-13 |
 | Reny Picot Slicing Brie Cheese 454 g / 1 lb | Reny Picot | $76.95 | 2026-12-11 |
 | Member's Selection Assorted Flavor Freshly Baked Cookies 144 Units | Member's Selection | $254.95 | 2026-12-11 |
 | Member's Selection Extra Virgin Olive Oil 8 Units / 750 mL / 25.3 oz | Member's Selection | $419.95 | 2026-12-09 |
@@ -109,7 +110,9 @@
 | Member's Selection Cookies and Cream Cake Decorated with Oreo Cookie 12 Slices | Member's Selection | $114.95 | 2026-12-06 |
 | O' Tasty Vegetable and Pork Potsticker 907 g / 2 lb | O'tasty | $102.95 | 2026-12-05 |
 | Frozen Lamb Leg Whole Vacuum Packed |  | $395.57 | 2026-12-04 |
-| Corn Pops Sweet Crunchy Corn Cereal 935 g / 33 oz | Corn Pops | $70.95 | 2026-12-03 |
 
 ## New Products Added Today
-No new products added today.
+
+| Product | Brand | Price | Category |
+|---------|-------|-------|----------|
+| Marismas Garden Olives Mix 652 g / 23 oz | Marismas | $29.70 | G10D03 |
