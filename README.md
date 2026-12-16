@@ -184,22 +184,22 @@ This project has recently gained unexpected attention. It was created for person
 # PriceSmart Products Analysis Report
 
 ## Basic Analysis
-- **Total products scraped**: 1193
-- **Total value**: $130,541.89
-- **Average price**: $109.42
+- **Total products scraped**: 1191
+- **Total value**: $129,900.15
+- **Average price**: $109.07
 
 ## Database Changes
 - **New products added**: 0
-- **Existing products updated**: 1193
-- **Price changes detected**: 29
-- **Stock/availability changes**: 29
-- **Discontinued products**: 0
+- **Existing products updated**: 1191
+- **Price changes detected**: 38
+- **Stock/availability changes**: 25
+- **Discontinued products**: 3
 
 ## Top 5 Brands
 
 | Brand | Count |
 |-------|-------|
-| Member's Selection | 178 |
+| Member's Selection | 177 |
 |  | 151 |
 | Swiss | 15 |
 | Badia | 14 |
@@ -217,37 +217,37 @@ This project has recently gained unexpected attention. It was created for person
 | Country Crock Plant Butter with Olive Oil 8 Units / 113.4 g / 4 oz | Country Crock | $99.95 | true |
 | Member's Selection Freshly Baked Carrot Cake with Cream Cheese-Flavored Frosting 12 to 16 Slices | Member's Selection | $139.95 | true |
 | Sol-ti Organic Functional Turmeric Shot 12 Units / 59 g / 2.1 oz  | Sol–ti | $299.95 | true |
+| Karibbean Flavours Pineapple and Sorrel Ham Glaze 2 Units / 359 mL / 12 oz | Karibbean Flavours | $28.95 | true |
 | Karibbean Flavours Assorted Baking Essences 3 Units / 150 mL / 5.07 oz | Karibbean Flavours | $22.95 | true |
-| Fine Choice Fresh Chicken Thighs | Fine Choice | $77.92 | true |
 
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1199
-- **Price increases**: 563
-- **Price decreases**: 601
-- **Average increase**: 10.5%
-- **Average decrease**: -6.6%
+- **Total price changes**: 1166
+- **Price increases**: 565
+- **Price decreases**: 566
+- **Average increase**: 10.8%
+- **Average decrease**: -6.3%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Frozen Beef Feet  | $125.26 | $124.96 | $-0.30 | -0.2% | Decrease |
-|  Regal Maui Trail Mix of Nuts and Seeds 908 g | $109.95 | $114.95 | $+5.00 | +4.5% | Increase |
-| Regal Tahiti Trail Mix of Nuts and Seeds 908 g / 2 lb | $94.95 | $99.95 | $+5.00 | +5.3% | Increase |
-| Member's Selection Frozen Boneless Pork Loin Roast Tray | $94.57 | $94.67 | $+0.10 | +0.1% | Increase |
-| Papaya | $36.27 | $36.24 | $-0.03 | -0.1% | Decrease |
-| Member's Selection Ready-to-Eat Barbecue Flavored Chicken Wings | $162.09 | $161.53 | $-0.56 | -0.3% | Decrease |
-| Chilled Chicken Gizzard Tray Pack | $43.32 | $43.46 | $+0.14 | +0.3% | Increase |
-| Fresh Chicken Mixed Parts Tray | $79.22 | $79.32 | $+0.10 | +0.1% | Increase |
-| Better Living Nuts, Seeds and Dehydrated Fruit Mix 16 Units / 56 g | $132.95 | $139.95 | $+7.00 | +5.3% | Increase |
-| Fresh Whole Chicken for Frying Bag | $293.67 | $293.50 | $-0.17 | -0.1% | Decrease |
-| Member's Selection Frozen Skin On Boneless Trout Fillet Vacuum Packaged Bag | $226.58 | $221.89 | $-4.69 | -2.1% | Decrease |
-| Member's Selection Frozen Bone-In Lamb Shoulder Round Tray | $136.70 | $136.51 | $-0.19 | -0.1% | Decrease |
-| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $145.73 | $145.38 | $-0.35 | -0.2% | Decrease |
-| Member's Selection Frozen Bone-In Lamb Stew Bag | $96.87 | $96.73 | $-0.14 | -0.1% | Decrease |
-| Member's Selection Frozen Oxtail Bag | $233.22 | $232.86 | $-0.36 | -0.2% | Decrease |
+| Cherries 454 g / 1 lb | $59.95 | $79.95 | $+20.00 | +33.4% | Increase |
+| Stahl Meyer Whole Smoked Frozen Turkey Thigh | $124.07 | $72.83 | $-51.24 | -41.3% | Decrease |
+| Frozen Pork Belly Skin On Sliced Tray  | $101.46 | $100.73 | $-0.73 | -0.7% | Decrease |
+| Frozen Lamb Shoulder Case | $1295.59 | $1314.56 | $+18.97 | +1.5% | Increase |
+| Cadbury Delicious Milk Chocolate Bar 180 g       | $58.95 | $61.95 | $+3.00 | +5.1% | Increase |
+| Pork Belly with Skin Frozen Vacuum Packaged | $254.51 | $252.11 | $-2.40 | -0.9% | Decrease |
+| Member's Selection Frozen Boneless Pork Loin Roast Tray | $94.67 | $94.78 | $+0.11 | +0.1% | Increase |
+| Marismas Garden Olives Mix 652 g / 23 oz | $29.70 | $99.95 | $+70.25 | +236.5% | Increase |
+| Fresh Chicken Mixed Parts Tray | $79.32 | $79.22 | $-0.10 | -0.1% | Decrease |
+| Nutrina Chilled Whole Chicken Bag | $352.40 | $354.61 | $+2.21 | +0.6% | Increase |
+| Member's Selection Frozen Skin On Boneless Trout Fillet Vacuum Packaged Bag | $221.89 | $218.06 | $-3.83 | -1.7% | Decrease |
+| Frozen Lamb Shoulder Chops Tray | $128.46 | $128.83 | $+0.37 | +0.3% | Increase |
+| Fresh Ground Chicken Meat Bag | $311.26 | $311.74 | $+0.48 | +0.2% | Increase |
+| Sweet Craft Dolceria Ube Cheesecake 6 Pack 113.4 g / 4 oz | $179.95 | $89.70 | $-90.25 | -50.2% | Decrease |
+| Member's Selection Frozen Bone-In Lamb Shoulder Round Tray | $136.51 | $136.70 | $+0.19 | +0.1% | Increase |
 
 ## Biggest Price Increases (All Time)
 
@@ -283,6 +283,9 @@ This project has recently gained unexpected attention. It was created for person
 
 | Product | Brand | Last Known Price | Discontinued Date |
 |---------|-------|------------------|-------------------|
+| Carapelli Oro Verde Italian Extra Virgin Olive Oil 1 L / 33.8 oz | Carapelli | $109.95 | 2026-12-16 |
+| Weetabix Wheat Cereal 2 Units / 215 g / 7.6 oz | Weetabix | $44.95 | 2026-12-16 |
+| Member's Selection Freshly Baked Sweet and Creamy Vanilla Cake 80 to 100 Slices | Member's Selection | $399.95 | 2026-12-16 |
 | Flavorite Cassatta Ice Cream 2.3 L / 77.7 oz | Flavorite | $14.95 | 2026-12-13 |
 | Reny Picot Slicing Brie Cheese 454 g / 1 lb | Reny Picot | $76.95 | 2026-12-11 |
 | Member's Selection Assorted Flavor Freshly Baked Cookies 144 Units | Member's Selection | $254.95 | 2026-12-11 |
@@ -290,9 +293,6 @@ This project has recently gained unexpected attention. It was created for person
 | Samyang Spicy Chicken-Flavored Ramen with Cheese Sauce 5 Units / 140 g | Samyang | $74.95 | 2026-12-08 |
 | Sambazon Acai Bowl 6 Units / 167 g / 5.9 oz | Sambazon | $174.95 | 2026-12-06 |
 | Frozen Lamb Leg Whole Boneless Tray Pack |  | $319.88 | 2026-12-06 |
-| Member's Selection Cookies and Cream Cake Decorated with Oreo Cookie 12 Slices | Member's Selection | $114.95 | 2026-12-06 |
-| O' Tasty Vegetable and Pork Potsticker 907 g / 2 lb | O'tasty | $102.95 | 2026-12-05 |
-| Frozen Lamb Leg Whole Vacuum Packed |  | $395.57 | 2026-12-04 |
 
 ## New Products Added Today
 No new products added today.
