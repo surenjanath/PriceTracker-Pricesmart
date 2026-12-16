@@ -2,15 +2,15 @@
 
 ## Basic Analysis
 - **Total products scraped**: 1193
-- **Total value**: $130,562.78
-- **Average price**: $109.44
+- **Total value**: $130,541.89
+- **Average price**: $109.42
 
 ## Database Changes
-- **New products added**: 1
-- **Existing products updated**: 1192
-- **Price changes detected**: 58
-- **Stock/availability changes**: 26
-- **Discontinued products**: 1
+- **New products added**: 0
+- **Existing products updated**: 1193
+- **Price changes detected**: 29
+- **Stock/availability changes**: 29
+- **Discontinued products**: 0
 
 ## Top 5 Brands
 
@@ -34,37 +34,37 @@
 | Country Crock Plant Butter with Olive Oil 8 Units / 113.4 g / 4 oz | Country Crock | $99.95 | true |
 | Member's Selection Freshly Baked Carrot Cake with Cream Cheese-Flavored Frosting 12 to 16 Slices | Member's Selection | $139.95 | true |
 | Sol-ti Organic Functional Turmeric Shot 12 Units / 59 g / 2.1 oz  | Sol–ti | $299.95 | true |
-| Karibbean Flavours Pineapple and Sorrel Ham Glaze 2 Units / 359 mL / 12 oz | Karibbean Flavours | $28.95 | true |
 | Karibbean Flavours Assorted Baking Essences 3 Units / 150 mL / 5.07 oz | Karibbean Flavours | $22.95 | true |
+| Fine Choice Fresh Chicken Thighs | Fine Choice | $77.92 | true |
 
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1200
+- **Total price changes**: 1199
 - **Price increases**: 563
-- **Price decreases**: 602
-- **Average increase**: 10.6%
-- **Average decrease**: -6.5%
+- **Price decreases**: 601
+- **Average increase**: 10.5%
+- **Average decrease**: -6.6%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Fresh Seasoned BBQ Chicken Quarters Bag | $90.75 | $90.98 | $+0.23 | +0.3% | Increase |
-| Fresh Chicken Breast Boneless Skinless Tray | $137.17 | $136.72 | $-0.45 | -0.3% | Decrease |
-| Bigelow Vanilla Chai Tea 60 Bags / 139 g | $75.45 | $92.95 | $+17.50 | +23.2% | Increase |
-| Frozen Imported Pork Leg Slices | $92.60 | $92.95 | $+0.35 | +0.4% | Increase |
-| Fresh Beef Ribeye Steak Vacuum Packed | $3284.01 | $3325.58 | $+41.57 | +1.3% | Increase |
-| Papaya | $36.24 | $36.27 | $+0.03 | +0.1% | Increase |
-| Frozen Beef Feet | $97.04 | $97.28 | $+0.24 | +0.2% | Increase |
-| Marismas Garden Olives Mix 652 g / 23 oz | $0.00 | $29.70 | $+29.70 | +100.0% | New |
-| Member's Selection Ready-to-Eat Barbecue Flavored Chicken Wings | $162.66 | $162.09 | $-0.57 | -0.4% | Decrease |
-| Pork Belly with Skin Frozen Vacuum Packaged | $257.99 | $254.51 | $-3.48 | -1.3% | Decrease |
-| Member's Selection Frozen Boneless Pork Loin Roast Tray | $93.83 | $94.57 | $+0.74 | +0.8% | Increase |
-| Frozen Skinless Boneless Beef Shoulder Clod Steaks Tray | $118.23 | $118.42 | $+0.19 | +0.2% | Increase |
-| Ribeye Choice Fillet Fresh Tray | $377.06 | $381.25 | $+4.19 | +1.1% | Increase |
-| Member's Selection Frozen Lamb Neck, Bone in, skinless, Tray | $92.75 | $92.89 | $+0.14 | +0.2% | Increase |
-| Fresh Chicken Thighs Boneless Tray | $90.67 | $90.80 | $+0.13 | +0.1% | Increase |
+| Frozen Beef Feet  | $125.26 | $124.96 | $-0.30 | -0.2% | Decrease |
+|  Regal Maui Trail Mix of Nuts and Seeds 908 g | $109.95 | $114.95 | $+5.00 | +4.5% | Increase |
+| Regal Tahiti Trail Mix of Nuts and Seeds 908 g / 2 lb | $94.95 | $99.95 | $+5.00 | +5.3% | Increase |
+| Member's Selection Frozen Boneless Pork Loin Roast Tray | $94.57 | $94.67 | $+0.10 | +0.1% | Increase |
+| Papaya | $36.27 | $36.24 | $-0.03 | -0.1% | Decrease |
+| Member's Selection Ready-to-Eat Barbecue Flavored Chicken Wings | $162.09 | $161.53 | $-0.56 | -0.3% | Decrease |
+| Chilled Chicken Gizzard Tray Pack | $43.32 | $43.46 | $+0.14 | +0.3% | Increase |
+| Fresh Chicken Mixed Parts Tray | $79.22 | $79.32 | $+0.10 | +0.1% | Increase |
+| Better Living Nuts, Seeds and Dehydrated Fruit Mix 16 Units / 56 g | $132.95 | $139.95 | $+7.00 | +5.3% | Increase |
+| Fresh Whole Chicken for Frying Bag | $293.67 | $293.50 | $-0.17 | -0.1% | Decrease |
+| Member's Selection Frozen Skin On Boneless Trout Fillet Vacuum Packaged Bag | $226.58 | $221.89 | $-4.69 | -2.1% | Decrease |
+| Member's Selection Frozen Bone-In Lamb Shoulder Round Tray | $136.70 | $136.51 | $-0.19 | -0.1% | Decrease |
+| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $145.73 | $145.38 | $-0.35 | -0.2% | Decrease |
+| Member's Selection Frozen Bone-In Lamb Stew Bag | $96.87 | $96.73 | $-0.14 | -0.1% | Decrease |
+| Member's Selection Frozen Oxtail Bag | $233.22 | $232.86 | $-0.36 | -0.2% | Decrease |
 
 ## Biggest Price Increases (All Time)
 
@@ -112,7 +112,4 @@
 | Frozen Lamb Leg Whole Vacuum Packed |  | $395.57 | 2026-12-04 |
 
 ## New Products Added Today
-
-| Product | Brand | Price | Category |
-|---------|-------|-------|----------|
-| Marismas Garden Olives Mix 652 g / 23 oz | Marismas | $29.70 | G10D03 |
+No new products added today.
