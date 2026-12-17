@@ -1,22 +1,22 @@
 # PriceSmart Products Analysis Report
 
 ## Basic Analysis
-- **Total products scraped**: 1191
-- **Total value**: $129,900.15
-- **Average price**: $109.07
+- **Total products scraped**: 1195
+- **Total value**: $130,947.37
+- **Average price**: $109.58
 
 ## Database Changes
-- **New products added**: 0
-- **Existing products updated**: 1191
-- **Price changes detected**: 38
-- **Stock/availability changes**: 25
-- **Discontinued products**: 3
+- **New products added**: 3
+- **Existing products updated**: 1192
+- **Price changes detected**: 52
+- **Stock/availability changes**: 21
+- **Discontinued products**: 1
 
 ## Top 5 Brands
 
 | Brand | Count |
 |-------|-------|
-| Member's Selection | 177 |
+| Member's Selection | 179 |
 |  | 151 |
 | Swiss | 15 |
 | Badia | 14 |
@@ -40,31 +40,31 @@
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1166
-- **Price increases**: 565
-- **Price decreases**: 566
-- **Average increase**: 10.8%
-- **Average decrease**: -6.3%
+- **Total price changes**: 1221
+- **Price increases**: 599
+- **Price decreases**: 584
+- **Average increase**: 10.3%
+- **Average decrease**: -6.2%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Cherries 454 g / 1 lb | $59.95 | $79.95 | $+20.00 | +33.4% | Increase |
-| Stahl Meyer Whole Smoked Frozen Turkey Thigh | $124.07 | $72.83 | $-51.24 | -41.3% | Decrease |
-| Frozen Pork Belly Skin On Sliced Tray  | $101.46 | $100.73 | $-0.73 | -0.7% | Decrease |
-| Frozen Lamb Shoulder Case | $1295.59 | $1314.56 | $+18.97 | +1.5% | Increase |
-| Cadbury Delicious Milk Chocolate Bar 180 g       | $58.95 | $61.95 | $+3.00 | +5.1% | Increase |
-| Pork Belly with Skin Frozen Vacuum Packaged | $254.51 | $252.11 | $-2.40 | -0.9% | Decrease |
-| Member's Selection Frozen Boneless Pork Loin Roast Tray | $94.67 | $94.78 | $+0.11 | +0.1% | Increase |
-| Marismas Garden Olives Mix 652 g / 23 oz | $29.70 | $99.95 | $+70.25 | +236.5% | Increase |
-| Fresh Chicken Mixed Parts Tray | $79.32 | $79.22 | $-0.10 | -0.1% | Decrease |
-| Nutrina Chilled Whole Chicken Bag | $352.40 | $354.61 | $+2.21 | +0.6% | Increase |
-| Member's Selection Frozen Skin On Boneless Trout Fillet Vacuum Packaged Bag | $221.89 | $218.06 | $-3.83 | -1.7% | Decrease |
-| Frozen Lamb Shoulder Chops Tray | $128.46 | $128.83 | $+0.37 | +0.3% | Increase |
-| Fresh Ground Chicken Meat Bag | $311.26 | $311.74 | $+0.48 | +0.2% | Increase |
-| Sweet Craft Dolceria Ube Cheesecake 6 Pack 113.4 g / 4 oz | $179.95 | $89.70 | $-90.25 | -50.2% | Decrease |
-| Member's Selection Frozen Bone-In Lamb Shoulder Round Tray | $136.51 | $136.70 | $+0.19 | +0.1% | Increase |
+| Cadbury Deliciously Creamy Milk Chocolate 360 g | $104.95 | $109.95 | $+5.00 | +4.8% | Increase |
+| Steep Organic Lemon Ginger Tea 60 bags / 2.2 g / 0.07 oz | $92.95 | $109.95 | $+17.00 | +18.3% | Increase |
+| Magnum Ice Cream Bars 9 Units / 79 g / 3 oz | $134.95 | $139.95 | $+5.00 | +3.7% | Increase |
+| Member's Selection Premium Carved Cooked Ham with Natural Juices 2 Units / 340 g / 12 oz  | $64.95 | $67.95 | $+3.00 | +4.6% | Increase |
+| Crix Limited Edition Crackers in Glass Jar 288 g / 10 oz | $0.00 | $36.95 | $+36.95 | +100.0% | New |
+| Setton Farms Raw Shelled Pistachios 567 g / 20 oz | $0.00 | $259.95 | $+259.95 | +100.0% | New |
+| Frozen Beef Feet  | $124.96 | $126.66 | $+1.70 | +1.4% | Increase |
+| Frozen Imported Pork Leg Slices | $92.95 | $93.53 | $+0.58 | +0.6% | Increase |
+| Fresh Beef Ribeye Steak Vacuum Packed | $3325.58 | $3450.31 | $+124.73 | +3.8% | Increase |
+| Frozen Lamb Shoulder Case | $1314.56 | $1402.10 | $+87.54 | +6.7% | Increase |
+| Frozen Pork Belly Skin On Sliced Tray  | $100.73 | $99.51 | $-1.22 | -1.2% | Decrease |
+| Ocean Delight Frozen Swai Fillet Skinless Bag 907 g / 2 lb | $56.95 | $57.95 | $+1.00 | +1.8% | Increase |
+| Ribeye Choice Fillet Fresh Tray | $381.25 | $393.82 | $+12.57 | +3.3% | Increase |
+| Member's Selection Frozen Lamb Neck, Bone in, skinless, Tray | $92.89 | $93.03 | $+0.14 | +0.2% | Increase |
+| Fresh Chicken Thighs Boneless Tray | $90.80 | $90.93 | $+0.13 | +0.1% | Increase |
 
 ## Biggest Price Increases (All Time)
 
@@ -100,16 +100,21 @@
 
 | Product | Brand | Last Known Price | Discontinued Date |
 |---------|-------|------------------|-------------------|
+| Dulcinea Cherry Plums 907 g / 2 lb | Dulcinea | $96.95 | 2026-12-16 |
 | Carapelli Oro Verde Italian Extra Virgin Olive Oil 1 L / 33.8 oz | Carapelli | $109.95 | 2026-12-16 |
 | Weetabix Wheat Cereal 2 Units / 215 g / 7.6 oz | Weetabix | $44.95 | 2026-12-16 |
 | Member's Selection Freshly Baked Sweet and Creamy Vanilla Cake 80 to 100 Slices | Member's Selection | $399.95 | 2026-12-16 |
 | Flavorite Cassatta Ice Cream 2.3 L / 77.7 oz | Flavorite | $14.95 | 2026-12-13 |
 | Reny Picot Slicing Brie Cheese 454 g / 1 lb | Reny Picot | $76.95 | 2026-12-11 |
 | Member's Selection Assorted Flavor Freshly Baked Cookies 144 Units | Member's Selection | $254.95 | 2026-12-11 |
-| Member's Selection Extra Virgin Olive Oil 8 Units / 750 mL / 25.3 oz | Member's Selection | $419.95 | 2026-12-09 |
 | Samyang Spicy Chicken-Flavored Ramen with Cheese Sauce 5 Units / 140 g | Samyang | $74.95 | 2026-12-08 |
 | Sambazon Acai Bowl 6 Units / 167 g / 5.9 oz | Sambazon | $174.95 | 2026-12-06 |
 | Frozen Lamb Leg Whole Boneless Tray Pack |  | $319.88 | 2026-12-06 |
 
 ## New Products Added Today
-No new products added today.
+
+| Product | Brand | Price | Category |
+|---------|-------|-------|----------|
+| Crix Limited Edition Crackers in Glass Jar 288 g / 10 oz | Crix | $36.95 | G10D03 |
+| Setton Farms Raw Shelled Pistachios 567 g / 20 oz | Setton Farms | $259.95 | G10D03 |
+| Member's Selection Non-Fat Plain Greek Yogurt 12 Units / 150 g / 5.3 oz | Member's Selection | $147.95 | G10D03 |
