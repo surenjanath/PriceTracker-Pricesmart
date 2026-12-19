@@ -185,22 +185,22 @@ This project has recently gained unexpected attention. It was created for person
 
 ## Basic Analysis
 - **Total products scraped**: 1200
-- **Total value**: $144,613.27
-- **Average price**: $120.51
+- **Total value**: $147,580.79
+- **Average price**: $122.98
 
 ## Database Changes
-- **New products added**: 11
-- **Existing products updated**: 1189
-- **Price changes detected**: 50
-- **Stock/availability changes**: 20
-- **Discontinued products**: 7
+- **New products added**: 4
+- **Existing products updated**: 1196
+- **Price changes detected**: 34
+- **Stock/availability changes**: 17
+- **Discontinued products**: 6
 
 ## Top 5 Brands
 
 | Brand | Count |
 |-------|-------|
 | Member's Selection | 178 |
-|  | 158 |
+|  | 157 |
 | Swiss | 15 |
 | Badia | 14 |
 | Kirkland Signature | 12 |
@@ -212,42 +212,42 @@ This project has recently gained unexpected attention. It was created for person
 | Mr. Brownie Galactic Brownies 40 Units / 25 g / 0.88 oz | Mr. Brownie | $139.95 | true |
 | Natnatural Artisan Cranberry & Walnut Toasts and Date & Almond Toasts 2 Units / 160 g / 5.64 oz | Natnatural | $79.95 | true |
 | Terra Delyssa Extra Virgin Olive Oil 750 mL / 25.4 oz | Terra Delyssa | $58.95 | true |
-| POM Peach Passion White Tea 1.4 L / 48 oz | POM | $59.95 | true |
 | Country Crock Plant Butter with Olive Oil 8 Units / 113.4 g / 4 oz | Country Crock | $99.95 | true |
-| Sol-ti Organic Functional Turmeric Shot 12 Units / 59 g / 2.1 oz  | Sol–ti | $299.95 | true |
+| POM Peach Passion White Tea 1.4 L / 48 oz | POM | $59.95 | true |
 | Member's Selection Freshly Baked Carrot Cake with Cream Cheese-Flavored Frosting 12 to 16 Slices | Member's Selection | $139.95 | true |
-| Karibbean Flavours Assorted Baking Essences 3 Units / 150 mL / 5.07 oz | Karibbean Flavours | $22.95 | true |
+| Sol-ti Organic Functional Turmeric Shot 12 Units / 59 g / 2.1 oz  | Sol–ti | $299.95 | true |
 | Karibbean Flavours Pineapple and Sorrel Ham Glaze 2 Units / 359 mL / 12 oz | Karibbean Flavours | $28.95 | true |
-| Fine Choice Fresh Chicken Thighs | Fine Choice | $77.92 | true |
+| Karibbean Flavours Assorted Baking Essences 3 Units / 150 mL / 5.07 oz | Karibbean Flavours | $22.95 | true |
+| Fine Choice Fresh Chicken Thighs | Fine Choice | $77.67 | true |
 
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1251
-- **Price increases**: 610
-- **Price decreases**: 592
-- **Average increase**: 11.1%
+- **Total price changes**: 1260
+- **Price increases**: 605
+- **Price decreases**: 602
+- **Average increase**: 11.0%
 - **Average decrease**: -6.2%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Fresh Chicken Wings | $0.00 | $77.67 | $+77.67 | +100.0% | New |
-| Frozen Boneless Pork Butt Case | $0.00 | $1455.45 | $+1455.45 | +100.0% | New |
-| Frozen Beef Tails Case | $0.00 | $2634.15 | $+2634.15 | +100.0% | New |
-| Basilur Winter Festival Black Tea in Collectible Christmas Tin / 75 g / 2.65 oz | $0.00 | $89.95 | $+89.95 | +100.0% | New |
-| Basilur Festive Delight Black Tea in Collectible Christmas Tin / 75 g / 2.65 oz | $0.00 | $89.95 | $+89.95 | +100.0% | New |
-| Rainbow Dry Pigeon Peas 2.2 kg | $0.00 | $54.95 | $+54.95 | +100.0% | New |
-| Fresh Beef Eye of Round Case | $0.00 | $3958.20 | $+3958.20 | +100.0% | New |
-| Frozen Bone-In Goat Carcass Case | $1223.13 | $1848.75 | $+625.62 | +51.1% | Increase |
-| Frozen Bone-In Pork Loin Case | $0.00 | $2398.55 | $+2398.55 | +100.0% | New |
-| Frozen Pork Belly Skin On Case | $1234.61 | $1260.35 | $+25.74 | +2.1% | Increase |
-| Frozen Bone-In Smoked Pork Loin, Vacuum Packaged, Whole Piece | $76.61 | $76.96 | $+0.35 | +0.5% | Increase |
-| Philadelphia Cream Cheese 2 Units / 453 g / 16 oz | $79.70 | $114.95 | $+35.25 | +44.2% | Increase |
-| Frozen Bone-In Pork Shoulder Case | $0.00 | $1213.65 | $+1213.65 | +100.0% | New |
-| Frozen Sliced Turkey Wings, Bag | $158.55 | $159.00 | $+0.45 | +0.3% | Increase |
-| Fresh Beef Ribeye Steak Vacuum Packed | $3450.31 | $3319.60 | $-130.71 | -3.8% | Decrease |
+| Bloom Apple-Flavored Carbonated Energy Drink 12 Units / 355 mL | $0.00 | $234.95 | $+234.95 | +100.0% | New |
+| Frozen Lamb Breast  | $0.00 | $112.74 | $+112.74 | +100.0% | New |
+| Chung Chun Brand Dried Shiitake Mushrooms 3 Units / 65 g | $0.00 | $65.95 | $+65.95 | +100.0% | New |
+| Moo Sweetened Condensed Milk 5 Units / 350 g / 12.35 oz | $0.00 | $74.95 | $+74.95 | +100.0% | New |
+| Frozen Bone-In Smoked Pork Loin, Vacuum Packaged, Whole Piece | $76.96 | $76.61 | $-0.35 | -0.5% | Decrease |
+| Frozen Beef Feet  | $126.66 | $126.96 | $+0.30 | +0.2% | Increase |
+| Frozen Imported Pork Leg Slices | $93.53 | $93.42 | $-0.11 | -0.1% | Decrease |
+| Frozen Sliced Turkey Wings, Bag | $159.00 | $159.46 | $+0.46 | +0.3% | Increase |
+| Frozen Sliced Turkey Drumsticks | $121.29 | $121.38 | $+0.09 | +0.1% | Increase |
+| Campoverde Mango Chunks 1.36 kg / 3 lb | $94.95 | $47.70 | $-47.25 | -49.8% | Decrease |
+| Member's Selection Ready-to-Eat Barbecue Flavored Chicken Wings | $161.53 | $160.96 | $-0.57 | -0.4% | Decrease |
+| Fresh Beef Striploin Steak Tray | $195.78 | $195.17 | $-0.61 | -0.3% | Decrease |
+| Vital Organics Green Organic Cold Press Green Juice 1 L | $62.95 | $55.95 | $-7.00 | -11.1% | Decrease |
+| Papaya | $36.21 | $36.14 | $-0.07 | -0.2% | Decrease |
+| Member's Selection Frozen Boneless Pork Loin Roast Tray | $94.67 | $95.31 | $+0.64 | +0.7% | Increase |
 
 ## Biggest Price Increases (All Time)
 
@@ -283,29 +283,22 @@ This project has recently gained unexpected attention. It was created for person
 
 | Product | Brand | Last Known Price | Discontinued Date |
 |---------|-------|------------------|-------------------|
+| LUSH Assorted Fruit Drink 24 Units / 200 mL | Lush | $59.95 | 2026-12-18 |
+| Cherry Tomato 500 g / 1.1 lb |  | $32.95 | 2026-12-18 |
+| Fresh Halloween Pumpkin |  | $119.95 | 2026-12-18 |
+| Fresh Cantaloupe Melon |  | $64.95 | 2026-12-18 |
+| Pineapple Crownless Fresh |  | $24.95 | 2026-12-18 |
+| Smoked Pork Chop with Bone Frozen Tray |  | $91.32 | 2026-12-18 |
 | Nature's Pride Red Beans 1.8 kg / 4 lb | Nature's Pride | $59.95 | 2026-12-17 |
 | Creamery Novelties Neapolitan Ice Cream 3.78 L / 127.8 oz | Creamery Novelties | $49.95 | 2026-12-17 |
 | Marbella Cuban-Style Sushi Roll 10 Units | Marbella | $58.95 | 2026-12-17 |
 | Perrier Natural Sparkling Mineral Water 6 Units / 1 L | Perrier | $108.70 | 2026-12-17 |
-| Fresh Seedless Red Grapes 907 g / 2 lb |  | $79.95 | 2026-12-17 |
-| Karibbean Flavours Triple Refined Iodized Salt 1.2 kg | Karibbean Flavours | $10.70 | 2026-12-17 |
-| Member's Selection Extra Virgin Olive Oil 8 Units / 750 mL / 25.3 oz | Member's Selection | $419.95 | 2026-12-17 |
-| Dulcinea Cherry Plums 907 g / 2 lb | Dulcinea | $96.95 | 2026-12-16 |
-| Carapelli Oro Verde Italian Extra Virgin Olive Oil 1 L / 33.8 oz | Carapelli | $109.95 | 2026-12-16 |
-| Weetabix Wheat Cereal 2 Units / 215 g / 7.6 oz | Weetabix | $44.95 | 2026-12-16 |
 
 ## New Products Added Today
 
 | Product | Brand | Price | Category |
 |---------|-------|-------|----------|
-| Fresh Chicken Wings |  | $77.67 | G10D03 |
-| Frozen Boneless Pork Butt Case |  | $1455.45 | G10D03 |
-| Frozen Beef Tails Case |  | $2634.15 | G10D03 |
-| Basilur Winter Festival Black Tea in Collectible Christmas Tin / 75 g / 2.65 oz | Basilur | $89.95 | G10D03 |
-| Basilur Festive Delight Black Tea in Collectible Christmas Tin / 75 g / 2.65 oz | Basilur | $89.95 | G10D03 |
-| Rainbow Dry Pigeon Peas 2.2 kg | Rainbow | $54.95 | G10D03 |
-| Fresh Beef Eye of Round Case |  | $3958.20 | G10D03 |
-| Frozen Bone-In Pork Loin Case |  | $2398.55 | G10D03 |
-| Frozen Bone-In Pork Shoulder Case |  | $1213.65 | G10D03 |
-| Member's Selection Frozen Bone-In Pork Leg Case |  | $704.25 | G10D03 |
-| Frozen Bone In Baby Back Ribs Vacuum Packaged Case |  | $1385.10 | G10D03 |
+| Bloom Apple-Flavored Carbonated Energy Drink 12 Units / 355 mL |  | $234.95 | G10D03 |
+| Frozen Lamb Breast  |  | $112.74 | G10D03 |
+| Chung Chun Brand Dried Shiitake Mushrooms 3 Units / 65 g | Chung Chun | $65.95 | G10D03 |
+| Moo Sweetened Condensed Milk 5 Units / 350 g / 12.35 oz | Moo | $74.95 | G10D03 |
