@@ -185,25 +185,25 @@ This project has recently gained unexpected attention. It was created for person
 
 ## Basic Analysis
 - **Total products scraped**: 1200
-- **Total value**: $147,580.79
-- **Average price**: $122.98
+- **Total value**: $147,820.60
+- **Average price**: $123.18
 
 ## Database Changes
-- **New products added**: 4
-- **Existing products updated**: 1196
-- **Price changes detected**: 34
-- **Stock/availability changes**: 17
-- **Discontinued products**: 6
+- **New products added**: 3
+- **Existing products updated**: 1197
+- **Price changes detected**: 31
+- **Stock/availability changes**: 28
+- **Discontinued products**: 4
 
 ## Top 5 Brands
 
 | Brand | Count |
 |-------|-------|
 | Member's Selection | 178 |
-|  | 157 |
+|  | 156 |
 | Swiss | 15 |
 | Badia | 14 |
-| Kirkland Signature | 12 |
+| Karibbean Flavours | 12 |
 
 ## Recent Products
 
@@ -223,31 +223,31 @@ This project has recently gained unexpected attention. It was created for person
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1260
-- **Price increases**: 605
-- **Price decreases**: 602
-- **Average increase**: 11.0%
-- **Average decrease**: -6.2%
+- **Total price changes**: 1224
+- **Price increases**: 584
+- **Price decreases**: 586
+- **Average increase**: 11.4%
+- **Average decrease**: -6.1%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Bloom Apple-Flavored Carbonated Energy Drink 12 Units / 355 mL | $0.00 | $234.95 | $+234.95 | +100.0% | New |
-| Frozen Lamb Breast  | $0.00 | $112.74 | $+112.74 | +100.0% | New |
-| Chung Chun Brand Dried Shiitake Mushrooms 3 Units / 65 g | $0.00 | $65.95 | $+65.95 | +100.0% | New |
-| Moo Sweetened Condensed Milk 5 Units / 350 g / 12.35 oz | $0.00 | $74.95 | $+74.95 | +100.0% | New |
-| Frozen Bone-In Smoked Pork Loin, Vacuum Packaged, Whole Piece | $76.96 | $76.61 | $-0.35 | -0.5% | Decrease |
-| Frozen Beef Feet  | $126.66 | $126.96 | $+0.30 | +0.2% | Increase |
-| Frozen Imported Pork Leg Slices | $93.53 | $93.42 | $-0.11 | -0.1% | Decrease |
-| Frozen Sliced Turkey Wings, Bag | $159.00 | $159.46 | $+0.46 | +0.3% | Increase |
-| Frozen Sliced Turkey Drumsticks | $121.29 | $121.38 | $+0.09 | +0.1% | Increase |
-| Campoverde Mango Chunks 1.36 kg / 3 lb | $94.95 | $47.70 | $-47.25 | -49.8% | Decrease |
-| Member's Selection Ready-to-Eat Barbecue Flavored Chicken Wings | $161.53 | $160.96 | $-0.57 | -0.4% | Decrease |
-| Fresh Beef Striploin Steak Tray | $195.78 | $195.17 | $-0.61 | -0.3% | Decrease |
-| Vital Organics Green Organic Cold Press Green Juice 1 L | $62.95 | $55.95 | $-7.00 | -11.1% | Decrease |
-| Papaya | $36.21 | $36.14 | $-0.07 | -0.2% | Decrease |
-| Member's Selection Frozen Boneless Pork Loin Roast Tray | $94.67 | $95.31 | $+0.64 | +0.7% | Increase |
+| Fresh Chicken Wings | $77.67 | $77.92 | $+0.25 | +0.3% | Increase |
+| Fine Choice Fresh Marinated Chicken Tray | $91.21 | $90.98 | $-0.23 | -0.3% | Decrease |
+| Fresh Seasoned BBQ Chicken Quarters Bag | $90.98 | $90.75 | $-0.23 | -0.3% | Decrease |
+| Fresh Chicken Breast Bone In Tray | $94.66 | $94.75 | $+0.09 | +0.1% | Increase |
+| Karibbean Flavours Whole Thyme 150 g / 5.29 oz | $0.00 | $24.95 | $+24.95 | +100.0% | New |
+| Constance Estate Herb and Garlic Infused Coconut Oil 2 Units / 500 mL / 16.9 oz | $0.00 | $62.95 | $+62.95 | +100.0% | New |
+| Frozen Lamb Breast  | $112.74 | $132.00 | $+19.26 | +17.1% | Increase |
+| Frozen Imported Pork Leg Slices | $93.42 | $92.95 | $-0.47 | -0.5% | Decrease |
+| Truffettes A La Francaise Premium Cocoa Chocolate Truffles 375 g / 13 oz | $0.00 | $144.95 | $+144.95 | +100.0% | New |
+| Fresh Chicken Mixed Parts Tray | $79.02 | $78.92 | $-0.10 | -0.1% | Decrease |
+| Member's Selection Frozen Bone-In Lamb Shoulder Round Tray | $137.28 | $136.70 | $-0.58 | -0.4% | Decrease |
+| Fresh Chicken Thighs Boneless Bag | $353.71 | $353.47 | $-0.24 | -0.1% | Decrease |
+| Fresh Whole Chicken for Frying Bag | $292.31 | $291.46 | $-0.85 | -0.3% | Decrease |
+| Member's Selection Frozen Boneless Pork Butt Stew Tray | $77.28 | $77.41 | $+0.13 | +0.2% | Increase |
+| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $142.60 | $142.42 | $-0.18 | -0.1% | Decrease |
 
 ## Biggest Price Increases (All Time)
 
@@ -283,22 +283,21 @@ This project has recently gained unexpected attention. It was created for person
 
 | Product | Brand | Last Known Price | Discontinued Date |
 |---------|-------|------------------|-------------------|
+| Ribena Blackcurrant Juice 12 Units / 250 mL | Ribena | $79.95 | 2026-12-19 |
+| Marbella Asian Sushi Roll 10 Units | Marbella | $58.95 | 2026-12-19 |
+| EVE Sardines in Soybean Oil 6 Units / 106 g | Eve | $46.95 | 2026-12-19 |
+| Candied Cherries 1 kg / 2.2 lb |  | $89.95 | 2026-12-19 |
 | LUSH Assorted Fruit Drink 24 Units / 200 mL | Lush | $59.95 | 2026-12-18 |
 | Cherry Tomato 500 g / 1.1 lb |  | $32.95 | 2026-12-18 |
 | Fresh Halloween Pumpkin |  | $119.95 | 2026-12-18 |
 | Fresh Cantaloupe Melon |  | $64.95 | 2026-12-18 |
 | Pineapple Crownless Fresh |  | $24.95 | 2026-12-18 |
 | Smoked Pork Chop with Bone Frozen Tray |  | $91.32 | 2026-12-18 |
-| Nature's Pride Red Beans 1.8 kg / 4 lb | Nature's Pride | $59.95 | 2026-12-17 |
-| Creamery Novelties Neapolitan Ice Cream 3.78 L / 127.8 oz | Creamery Novelties | $49.95 | 2026-12-17 |
-| Marbella Cuban-Style Sushi Roll 10 Units | Marbella | $58.95 | 2026-12-17 |
-| Perrier Natural Sparkling Mineral Water 6 Units / 1 L | Perrier | $108.70 | 2026-12-17 |
 
 ## New Products Added Today
 
 | Product | Brand | Price | Category |
 |---------|-------|-------|----------|
-| Bloom Apple-Flavored Carbonated Energy Drink 12 Units / 355 mL |  | $234.95 | G10D03 |
-| Frozen Lamb Breast  |  | $112.74 | G10D03 |
-| Chung Chun Brand Dried Shiitake Mushrooms 3 Units / 65 g | Chung Chun | $65.95 | G10D03 |
-| Moo Sweetened Condensed Milk 5 Units / 350 g / 12.35 oz | Moo | $74.95 | G10D03 |
+| Karibbean Flavours Whole Thyme 150 g / 5.29 oz | Karibbean Flavours | $24.95 | G10D03 |
+| Constance Estate Herb and Garlic Infused Coconut Oil 2 Units / 500 mL / 16.9 oz | Constance Estate | $62.95 | G10D03 |
+| Truffettes A La Francaise Premium Cocoa Chocolate Truffles 375 g / 13 oz | Truffettes | $144.95 | G10D03 |
