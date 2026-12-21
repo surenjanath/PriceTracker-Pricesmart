@@ -185,25 +185,25 @@ This project has recently gained unexpected attention. It was created for person
 
 ## Basic Analysis
 - **Total products scraped**: 1200
-- **Total value**: $147,820.60
-- **Average price**: $123.18
+- **Total value**: $148,059.76
+- **Average price**: $123.38
 
 ## Database Changes
-- **New products added**: 3
-- **Existing products updated**: 1197
+- **New products added**: 2
+- **Existing products updated**: 1198
 - **Price changes detected**: 31
-- **Stock/availability changes**: 28
-- **Discontinued products**: 4
+- **Stock/availability changes**: 31
+- **Discontinued products**: 3
 
 ## Top 5 Brands
 
 | Brand | Count |
 |-------|-------|
 | Member's Selection | 178 |
-|  | 156 |
+|  | 157 |
 | Swiss | 15 |
 | Badia | 14 |
-| Karibbean Flavours | 12 |
+| Kirkland Signature | 12 |
 
 ## Recent Products
 
@@ -215,39 +215,39 @@ This project has recently gained unexpected attention. It was created for person
 | Country Crock Plant Butter with Olive Oil 8 Units / 113.4 g / 4 oz | Country Crock | $99.95 | true |
 | POM Peach Passion White Tea 1.4 L / 48 oz | POM | $59.95 | true |
 | Member's Selection Freshly Baked Carrot Cake with Cream Cheese-Flavored Frosting 12 to 16 Slices | Member's Selection | $139.95 | true |
-| Sol-ti Organic Functional Turmeric Shot 12 Units / 59 g / 2.1 oz  | Sol–ti | $299.95 | true |
 | Karibbean Flavours Pineapple and Sorrel Ham Glaze 2 Units / 359 mL / 12 oz | Karibbean Flavours | $28.95 | true |
+| Sol-ti Organic Functional Turmeric Shot 12 Units / 59 g / 2.1 oz  | Sol–ti | $299.95 | true |
 | Karibbean Flavours Assorted Baking Essences 3 Units / 150 mL / 5.07 oz | Karibbean Flavours | $22.95 | true |
 | Fine Choice Fresh Chicken Thighs | Fine Choice | $77.67 | true |
 
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1224
-- **Price increases**: 584
-- **Price decreases**: 586
-- **Average increase**: 11.4%
-- **Average decrease**: -6.1%
+- **Total price changes**: 1181
+- **Price increases**: 568
+- **Price decreases**: 561
+- **Average increase**: 11.1%
+- **Average decrease**: -6.0%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Fresh Chicken Wings | $77.67 | $77.92 | $+0.25 | +0.3% | Increase |
-| Fine Choice Fresh Marinated Chicken Tray | $91.21 | $90.98 | $-0.23 | -0.3% | Decrease |
-| Fresh Seasoned BBQ Chicken Quarters Bag | $90.98 | $90.75 | $-0.23 | -0.3% | Decrease |
-| Fresh Chicken Breast Bone In Tray | $94.66 | $94.75 | $+0.09 | +0.1% | Increase |
-| Karibbean Flavours Whole Thyme 150 g / 5.29 oz | $0.00 | $24.95 | $+24.95 | +100.0% | New |
-| Constance Estate Herb and Garlic Infused Coconut Oil 2 Units / 500 mL / 16.9 oz | $0.00 | $62.95 | $+62.95 | +100.0% | New |
-| Frozen Lamb Breast  | $112.74 | $132.00 | $+19.26 | +17.1% | Increase |
-| Frozen Imported Pork Leg Slices | $93.42 | $92.95 | $-0.47 | -0.5% | Decrease |
-| Truffettes A La Francaise Premium Cocoa Chocolate Truffles 375 g / 13 oz | $0.00 | $144.95 | $+144.95 | +100.0% | New |
-| Fresh Chicken Mixed Parts Tray | $79.02 | $78.92 | $-0.10 | -0.1% | Decrease |
-| Member's Selection Frozen Bone-In Lamb Shoulder Round Tray | $137.28 | $136.70 | $-0.58 | -0.4% | Decrease |
-| Fresh Chicken Thighs Boneless Bag | $353.71 | $353.47 | $-0.24 | -0.1% | Decrease |
-| Fresh Whole Chicken for Frying Bag | $292.31 | $291.46 | $-0.85 | -0.3% | Decrease |
-| Member's Selection Frozen Boneless Pork Butt Stew Tray | $77.28 | $77.41 | $+0.13 | +0.2% | Increase |
-| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $142.60 | $142.42 | $-0.18 | -0.1% | Decrease |
+| Fresh Chicken Wings | $77.92 | $77.67 | $-0.25 | -0.3% | Decrease |
+| Fresh Chicken Mixed Parts Tray | $78.92 | $78.62 | $-0.30 | -0.4% | Decrease |
+| Fresh Chicken Thighs Boneless Tray | $90.67 | $90.80 | $+0.13 | +0.1% | Increase |
+| Fresh Whole Chicken for Frying Bag | $291.46 | $291.29 | $-0.17 | -0.1% | Decrease |
+| Frozen Lamb Breast  | $132.00 | $134.37 | $+2.37 | +1.8% | Increase |
+| Frozen Sliced Turkey Wings, Bag | $159.46 | $160.60 | $+1.14 | +0.7% | Increase |
+| Kahlua Coffee Temptations Praline-Style Chocolates 301 g / 10.06 oz | $0.00 | $134.95 | $+134.95 | +100.0% | New |
+| Frozen Sliced Turkey Drumsticks | $121.38 | $122.24 | $+0.86 | +0.7% | Increase |
+| Frozen Pork Belly Skin On Sliced Tray  | $92.17 | $91.94 | $-0.23 | -0.2% | Decrease |
+| Member's Selection Ready-to-Eat Barbecue Flavored Chicken Wings | $160.96 | $161.25 | $+0.29 | +0.2% | Increase |
+| Fresh Beef Striploin Steak Tray | $195.17 | $193.95 | $-1.22 | -0.6% | Decrease |
+| Member's Selection Frozen Boneless Pork Loin Roast Tray | $95.31 | $95.20 | $-0.11 | -0.1% | Decrease |
+| Frozen Imported Pork Leg Slices | $92.95 | $93.18 | $+0.23 | +0.2% | Increase |
+| Fresh Ground Chicken Meat Bag | $311.74 | $311.98 | $+0.24 | +0.1% | Increase |
+| Member's Selection Frozen Bone-In Lamb Shoulder Round Tray | $136.70 | $136.89 | $+0.19 | +0.1% | Increase |
 
 ## Biggest Price Increases (All Time)
 
@@ -283,21 +283,20 @@ This project has recently gained unexpected attention. It was created for person
 
 | Product | Brand | Last Known Price | Discontinued Date |
 |---------|-------|------------------|-------------------|
+| Donafe's Egg Free Carrot Cake 10 to 12 Slices | Donafe's | $134.95 | 2026-12-20 |
+| Nature's Pride Pigeon Peas 1.8 kg / 4 lb | Nature's Pride | $43.95 | 2026-12-20 |
+| Karibbean Flavours Geera Ground Roasted 475 g | Karibbean Flavours | $44.70 | 2026-12-20 |
 | Ribena Blackcurrant Juice 12 Units / 250 mL | Ribena | $79.95 | 2026-12-19 |
 | Marbella Asian Sushi Roll 10 Units | Marbella | $58.95 | 2026-12-19 |
 | EVE Sardines in Soybean Oil 6 Units / 106 g | Eve | $46.95 | 2026-12-19 |
-| Candied Cherries 1 kg / 2.2 lb |  | $89.95 | 2026-12-19 |
 | LUSH Assorted Fruit Drink 24 Units / 200 mL | Lush | $59.95 | 2026-12-18 |
 | Cherry Tomato 500 g / 1.1 lb |  | $32.95 | 2026-12-18 |
 | Fresh Halloween Pumpkin |  | $119.95 | 2026-12-18 |
 | Fresh Cantaloupe Melon |  | $64.95 | 2026-12-18 |
-| Pineapple Crownless Fresh |  | $24.95 | 2026-12-18 |
-| Smoked Pork Chop with Bone Frozen Tray |  | $91.32 | 2026-12-18 |
 
 ## New Products Added Today
 
 | Product | Brand | Price | Category |
 |---------|-------|-------|----------|
-| Karibbean Flavours Whole Thyme 150 g / 5.29 oz | Karibbean Flavours | $24.95 | G10D03 |
-| Constance Estate Herb and Garlic Infused Coconut Oil 2 Units / 500 mL / 16.9 oz | Constance Estate | $62.95 | G10D03 |
-| Truffettes A La Francaise Premium Cocoa Chocolate Truffles 375 g / 13 oz | Truffettes | $144.95 | G10D03 |
+| Kahlua Coffee Temptations Praline-Style Chocolates 301 g / 10.06 oz | Kahlua | $134.95 | G10D03 |
+| Oikos Pro Protein Yogurt Strawberry and Peach 12 Units / 207 mL / 7 oz | Oikos | $219.95 | G10D03 |
