@@ -185,25 +185,25 @@ This project has recently gained unexpected attention. It was created for person
 
 ## Basic Analysis
 - **Total products scraped**: 1200
-- **Total value**: $147,884.71
-- **Average price**: $123.24
+- **Total value**: $148,298.12
+- **Average price**: $123.58
 
 ## Database Changes
-- **New products added**: 2
-- **Existing products updated**: 1198
-- **Price changes detected**: 35
-- **Stock/availability changes**: 35
-- **Discontinued products**: 6
+- **New products added**: 0
+- **Existing products updated**: 1200
+- **Price changes detected**: 30
+- **Stock/availability changes**: 26
+- **Discontinued products**: 4
 
 ## Top 5 Brands
 
 | Brand | Count |
 |-------|-------|
-| Member's Selection | 178 |
-|  | 158 |
+| Member's Selection | 180 |
+|  | 159 |
 | Swiss | 15 |
 | Badia | 14 |
-| Karibbean Flavours | 12 |
+| Kirkland Signature | 12 |
 
 ## Recent Products
 
@@ -215,39 +215,39 @@ This project has recently gained unexpected attention. It was created for person
 | Country Crock Plant Butter with Olive Oil 8 Units / 113.4 g / 4 oz | Country Crock | $99.95 | true |
 | POM Peach Passion White Tea 1.4 L / 48 oz | POM | $59.95 | true |
 | Member's Selection Freshly Baked Carrot Cake with Cream Cheese-Flavored Frosting 12 to 16 Slices | Member's Selection | $139.95 | true |
-| Karibbean Flavours Pineapple and Sorrel Ham Glaze 2 Units / 359 mL / 12 oz | Karibbean Flavours | $28.95 | true |
 | Sol-ti Organic Functional Turmeric Shot 12 Units / 59 g / 2.1 oz  | Sol–ti | $299.95 | true |
-| Fine Choice Fresh Chicken Thighs | Fine Choice | $77.67 | true |
 | Gatorade Zero Sports Drink Assorted Flavors 12 Units / 500 mL / 16.91 oz | Gatorade | $96.95 | true |
+| Sunshine Snacks Assorted Flavors Crunchy Popcorn 12 Units | Sunshine Snacks | $54.95 | true |
+| Member's Selection Frozen Boneless Salmon Portions with Skin 680 g / 1.5 lb | Member's Selection | $177.95 | true |
 
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1218
-- **Price increases**: 585
+- **Total price changes**: 1222
+- **Price increases**: 594
 - **Price decreases**: 579
-- **Average increase**: 10.8%
-- **Average decrease**: -6.0%
+- **Average increase**: 10.9%
+- **Average decrease**: -6.1%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Great Foods Turkey Breast Roast 1.3 kg / 3 lb | $0.00 | $94.95 | $+94.95 | +100.0% | New |
-| Twinings Spicy Indian Chai Black Tea with Spices 50 Sachets | $0.00 | $65.95 | $+65.95 | +100.0% | New |
-| Frozen Lamb Breast  | $134.37 | $141.32 | $+6.95 | +5.2% | Increase |
-| Frozen Sliced Turkey Wings, Bag | $160.60 | $161.40 | $+0.80 | +0.5% | Increase |
-| Frozen Beef Feet  | $126.96 | $127.40 | $+0.44 | +0.3% | Increase |
-| Member's Selection Ready-to-Eat Barbecue Flavored Chicken Wings | $161.25 | $160.96 | $-0.29 | -0.2% | Decrease |
-| Member's Selection Frozen Boneless Pork Loin Roast Tray | $95.20 | $95.42 | $+0.22 | +0.2% | Increase |
-| Fresh Chicken Mixed Parts Tray | $78.62 | $78.52 | $-0.10 | -0.1% | Decrease |
-| Gouda Cheese Block | $91.05 | $90.92 | $-0.13 | -0.1% | Decrease |
-| Pork Belly with Skin Frozen Vacuum Packaged | $238.23 | $240.49 | $+2.26 | +0.9% | Increase |
-| Fresh Whole Chicken for Frying Bag | $291.29 | $291.12 | $-0.17 | -0.1% | Decrease |
-| Member's Selection Frozen Boneless Pork Butt Stew Tray | $77.41 | $77.65 | $+0.24 | +0.3% | Increase |
-| Member's Selection Frozen Bone-In Lamb Stew Bag | $97.32 | $97.61 | $+0.29 | +0.3% | Increase |
-| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $142.25 | $142.42 | $+0.17 | +0.1% | Increase |
-| Frozen Whole Boneless Pork Tenderloin Vacuum Packaged | $79.23 | $79.09 | $-0.14 | -0.2% | Decrease |
+| Chilled Boneless Beef Eye of Round Steak Tray Pack | $184.34 | $185.42 | $+1.08 | +0.6% | Increase |
+| Frozen Beef Feet  | $127.40 | $127.78 | $+0.38 | +0.3% | Increase |
+| Frozen Sliced Turkey Wings, Bag | $161.40 | $161.74 | $+0.34 | +0.2% | Increase |
+| Member's Selection Ready-to-Eat Barbecue Flavored Chicken Wings | $160.96 | $160.68 | $-0.28 | -0.2% | Decrease |
+| Frozen Sliced Turkey Drumsticks | $122.24 | $121.89 | $-0.35 | -0.3% | Decrease |
+| Fresh Beef Striploin Steak Tray | $193.95 | $194.56 | $+0.61 | +0.3% | Increase |
+| Member's Selection Frozen Boneless Pork Loin Roast Tray | $95.42 | $96.05 | $+0.63 | +0.7% | Increase |
+| Ribeye Choice Fillet Fresh Tray | $393.82 | $402.28 | $+8.46 | +2.1% | Increase |
+| Pork Belly with Skin Frozen Vacuum Packaged | $240.49 | $238.23 | $-2.26 | -0.9% | Decrease |
+| Member's Selection Frozen Bone-In Lamb Stew Bag | $97.61 | $97.76 | $+0.15 | +0.2% | Increase |
+| Fresh Boneless Beef Eye of Round Whole Piece Vacuum Packaged | $409.79 | $421.25 | $+11.46 | +2.8% | Increase |
+| Member's Selection Frozen Bone-In Pork Shoulder Picnic Stew, Tray | $63.83 | $63.93 | $+0.10 | +0.2% | Increase |
+| Member's Selection Frozen Boneless Pork Butt Stew Tray | $77.65 | $77.89 | $+0.24 | +0.3% | Increase |
+| Frozen Whole Boneless Pork Tenderloin Vacuum Packaged | $79.09 | $78.96 | $-0.13 | -0.2% | Decrease |
+| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $142.42 | $143.29 | $+0.87 | +0.6% | Increase |
 
 ## Biggest Price Increases (All Time)
 
@@ -283,20 +283,16 @@ This project has recently gained unexpected attention. It was created for person
 
 | Product | Brand | Last Known Price | Discontinued Date |
 |---------|-------|------------------|-------------------|
-| Bartlett Pear 1.3 kg / 3 lb |  | $72.95 | 2026-12-21 |
+| Oreo Golden Vanilla Flavor Cookies 2 Units / 432 g | Oreo | $44.95 | 2026-12-22 |
+| Gomi Boom Eye-Shaped Watermelon-flavored Gummies 1.2 kg | Gomi Boom | $59.70 | 2026-12-22 |
+| Jayone Honey Rice Rolls 2 Units / 80 g | Jayone | $39.95 | 2026-12-22 |
+| Rastelli's Herb Seasoned Pork Loin 1.8 kg / 4 lb | Rastelli's | $99.70 | 2026-12-22 |
 | Munchies Flamin' Hot Flavored Snack Mix 262.2 g / 9.25 oz | Munchies | $44.95 | 2026-12-21 |
 | Island Pride Strawberry Jam 3 Units / 380 g | Island Pride | $44.95 | 2026-12-21 |
 | Kawan Flaky Paratha 25 Units | Kawan | $99.95 | 2026-12-21 |
-| Nestos Capers in Brine 2 Units / 350 g / 12.4 oz | Nestos | $74.95 | 2026-12-21 |
-| Kirkland Signature Canned Chicken Breast in Water 6 Units / 196 g / 7 oz | Kirkland Signature | $169.95 | 2026-12-21 |
 | Donafe's Egg Free Carrot Cake 10 to 12 Slices | Donafe's | $134.95 | 2026-12-20 |
 | Nature's Pride Pigeon Peas 1.8 kg / 4 lb | Nature's Pride | $43.95 | 2026-12-20 |
 | Karibbean Flavours Geera Ground Roasted 475 g | Karibbean Flavours | $44.70 | 2026-12-20 |
-| Marbella Asian Sushi Roll 10 Units | Marbella | $58.95 | 2026-12-19 |
 
 ## New Products Added Today
-
-| Product | Brand | Price | Category |
-|---------|-------|-------|----------|
-| Great Foods Turkey Breast Roast 1.3 kg / 3 lb | Great Foods | $94.95 | G10D03 |
-| Twinings Spicy Indian Chai Black Tea with Spices 50 Sachets | Twinings | $65.95 | G10D03 |
+No new products added today.
