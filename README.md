@@ -185,22 +185,22 @@ This project has recently gained unexpected attention. It was created for person
 
 ## Basic Analysis
 - **Total products scraped**: 1200
-- **Total value**: $148,298.12
-- **Average price**: $123.58
+- **Total value**: $149,696.51
+- **Average price**: $124.75
 
 ## Database Changes
-- **New products added**: 0
-- **Existing products updated**: 1200
-- **Price changes detected**: 30
-- **Stock/availability changes**: 26
-- **Discontinued products**: 4
+- **New products added**: 2
+- **Existing products updated**: 1198
+- **Price changes detected**: 62
+- **Stock/availability changes**: 19
+- **Discontinued products**: 6
 
 ## Top 5 Brands
 
 | Brand | Count |
 |-------|-------|
-| Member's Selection | 180 |
-|  | 159 |
+| Member's Selection | 179 |
+|  | 161 |
 | Swiss | 15 |
 | Badia | 14 |
 | Kirkland Signature | 12 |
@@ -223,31 +223,31 @@ This project has recently gained unexpected attention. It was created for person
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1222
-- **Price increases**: 594
-- **Price decreases**: 579
-- **Average increase**: 10.9%
-- **Average decrease**: -6.1%
+- **Total price changes**: 1262
+- **Price increases**: 623
+- **Price decreases**: 588
+- **Average increase**: 10.3%
+- **Average decrease**: -6.4%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Chilled Boneless Beef Eye of Round Steak Tray Pack | $184.34 | $185.42 | $+1.08 | +0.6% | Increase |
-| Frozen Beef Feet  | $127.40 | $127.78 | $+0.38 | +0.3% | Increase |
-| Frozen Sliced Turkey Wings, Bag | $161.40 | $161.74 | $+0.34 | +0.2% | Increase |
-| Member's Selection Ready-to-Eat Barbecue Flavored Chicken Wings | $160.96 | $160.68 | $-0.28 | -0.2% | Decrease |
-| Frozen Sliced Turkey Drumsticks | $122.24 | $121.89 | $-0.35 | -0.3% | Decrease |
-| Fresh Beef Striploin Steak Tray | $193.95 | $194.56 | $+0.61 | +0.3% | Increase |
-| Member's Selection Frozen Boneless Pork Loin Roast Tray | $95.42 | $96.05 | $+0.63 | +0.7% | Increase |
-| Ribeye Choice Fillet Fresh Tray | $393.82 | $402.28 | $+8.46 | +2.1% | Increase |
-| Pork Belly with Skin Frozen Vacuum Packaged | $240.49 | $238.23 | $-2.26 | -0.9% | Decrease |
-| Member's Selection Frozen Bone-In Lamb Stew Bag | $97.61 | $97.76 | $+0.15 | +0.2% | Increase |
-| Fresh Boneless Beef Eye of Round Whole Piece Vacuum Packaged | $409.79 | $421.25 | $+11.46 | +2.8% | Increase |
-| Member's Selection Frozen Bone-In Pork Shoulder Picnic Stew, Tray | $63.83 | $63.93 | $+0.10 | +0.2% | Increase |
-| Member's Selection Frozen Boneless Pork Butt Stew Tray | $77.65 | $77.89 | $+0.24 | +0.3% | Increase |
-| Frozen Whole Boneless Pork Tenderloin Vacuum Packaged | $79.09 | $78.96 | $-0.13 | -0.2% | Decrease |
-| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $142.42 | $143.29 | $+0.87 | +0.6% | Increase |
+| Sabatasso's French Bread Pizza 9 Units / 152 g / 5.4 oz | $134.95 | $142.95 | $+8.00 | +5.9% | Increase |
+| Romaine Lettuce Hearts 3 Units | $42.95 | $54.94 | $+11.99 | +27.9% | Increase |
+| Sincerely Brigitte Cheese Sticks 24 Units / 510 g / 18 oz | $97.95 | $99.95 | $+2.00 | +2.0% | Increase |
+| Member's Selection Premium Smoked Turkey Breast 2 Units / 340 g / 12 oz | $84.95 | $81.95 | $-3.00 | -3.5% | Decrease |
+| Member's Selection Shredded Mozzarella Cheese 2.26 kg / 5 lb | $119.95 | $124.95 | $+5.00 | +4.2% | Increase |
+| Trini Mix Macerated Fruit Mix for Black Cake 750 mL / 25.36 oz | $0.00 | $96.95 | $+96.95 | +100.0% | New |
+| Frozen Rack of Lamb Case | $0.00 | $274.91 | $+274.91 | +100.0% | New |
+| Frozen Skin On Trout Fillet Vacuum Packaged Case | $1869.50 | $1949.50 | $+80.00 | +4.3% | Increase |
+| Chilled Boneless Beef Eye of Round Steak Tray Pack | $185.42 | $185.69 | $+0.27 | +0.1% | Increase |
+| Fresh Whole Striploin Fillet Vacuum packaged | $2252.07 | $2167.07 | $-85.00 | -3.8% | Decrease |
+| Frozen Beef Feet  | $127.78 | $128.00 | $+0.22 | +0.2% | Increase |
+| Frozen Sliced Turkey Wings, Bag | $161.74 | $162.76 | $+1.02 | +0.6% | Increase |
+| Member's Selection Ready-to-Eat Barbecue Flavored Chicken Wings | $160.68 | $160.12 | $-0.56 | -0.3% | Decrease |
+| Frozen Sliced Turkey Drumsticks | $121.89 | $121.72 | $-0.17 | -0.1% | Decrease |
+| Fresh Beef Striploin Steak Tray | $194.56 | $184.41 | $-10.15 | -5.2% | Decrease |
 
 ## Biggest Price Increases (All Time)
 
@@ -269,6 +269,7 @@ This project has recently gained unexpected attention. It was created for person
 | Product | Old Price | New Price | % Decrease |
 |---------|-----------|-----------|------------|
 | Hunt's Diced Tomatoes 8 Units / 411 g / 14.25 oz | $1999.00 | $104.95 | -94.7% |
+| Cultured Cravings Coconut Yogurt 12 Units / 150 g / 5.3 oz | $229.95 | $19.70 | -91.4% |
 | Tropical Frying Cheese 907 g / 32 oz | $92.95 | $9.70 | -89.6% |
 | Quantum Energy Bars Cookie Dough Flavor with Chocolate Chips and Peanut Butter with Dark Chocolate 16 Units / 48 g / 1.7 oz | $79.70 | $10.70 | -86.6% |
 | Member's Selection Premium Carved Cooked Ham with Natural Juices 2 Units / 340 g / 12 oz  | $69.95 | $9.70 | -86.1% |
@@ -277,22 +278,25 @@ This project has recently gained unexpected attention. It was created for person
 | Tropical Frying Cheese 907 g / 32 oz | $89.95 | $19.70 | -78.1% |
 | Belgioioso Fresh Mozzarella Snack Cheese 18 Units / 28 g / 1 oz | $89.95 | $19.70 | -78.1% |
 | Belgioioso Fresh Mozzarella Snack Cheese 18 Units / 28 g / 1 oz | $89.95 | $19.70 | -78.1% |
-| Belgioioso Fresh Mozzarella Cheese Pearls 2 Units / 225 g / 8 oz | $59.95 | $14.70 | -75.5% |
 
 ## Recently Discontinued Products
 
 | Product | Brand | Last Known Price | Discontinued Date |
 |---------|-------|------------------|-------------------|
-| Oreo Golden Vanilla Flavor Cookies 2 Units / 432 g | Oreo | $44.95 | 2026-12-22 |
+| Dare Real Fruit Superfruit Gummies 18 Units / 55 g | Dare | $88.70 | 2026-12-23 |
+| Sunberry Farms Organic Guava Nectar Juice - Gluten Free 3.78 L / 128 oz | Sunberry Farms | $88.95 | 2026-12-23 |
+| Guapa Frozen Pigeons Peas 908 g / 2 lb | Guapa | $59.95 | 2026-12-23 |
+| Nilo Coconut Water 12 Units / 320 mL / 10.82 oz | Nilo | $109.95 | 2026-12-23 |
+| Carr's Assorted Seasonal Crackers 400 g | Carr's | $60.70 | 2026-12-23 |
+| Quaker Quick Oats 2 Units /  1.13 kg / 40 oz | Quaker | $59.70 | 2026-12-23 |
 | Gomi Boom Eye-Shaped Watermelon-flavored Gummies 1.2 kg | Gomi Boom | $59.70 | 2026-12-22 |
-| Jayone Honey Rice Rolls 2 Units / 80 g | Jayone | $39.95 | 2026-12-22 |
 | Rastelli's Herb Seasoned Pork Loin 1.8 kg / 4 lb | Rastelli's | $99.70 | 2026-12-22 |
 | Munchies Flamin' Hot Flavored Snack Mix 262.2 g / 9.25 oz | Munchies | $44.95 | 2026-12-21 |
 | Island Pride Strawberry Jam 3 Units / 380 g | Island Pride | $44.95 | 2026-12-21 |
-| Kawan Flaky Paratha 25 Units | Kawan | $99.95 | 2026-12-21 |
-| Donafe's Egg Free Carrot Cake 10 to 12 Slices | Donafe's | $134.95 | 2026-12-20 |
-| Nature's Pride Pigeon Peas 1.8 kg / 4 lb | Nature's Pride | $43.95 | 2026-12-20 |
-| Karibbean Flavours Geera Ground Roasted 475 g | Karibbean Flavours | $44.70 | 2026-12-20 |
 
 ## New Products Added Today
-No new products added today.
+
+| Product | Brand | Price | Category |
+|---------|-------|-------|----------|
+| Trini Mix Macerated Fruit Mix for Black Cake 750 mL / 25.36 oz | Trini Mix | $96.95 | G10D03 |
+| Frozen Rack of Lamb Case |  | $274.91 | G10D03 |
