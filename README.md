@@ -185,15 +185,15 @@ This project has recently gained unexpected attention. It was created for person
 
 ## Basic Analysis
 - **Total products scraped**: 1200
-- **Total value**: $149,851.09
-- **Average price**: $124.88
+- **Total value**: $149,908.76
+- **Average price**: $124.92
 
 ## Database Changes
 - **New products added**: 0
 - **Existing products updated**: 1200
-- **Price changes detected**: 20
-- **Stock/availability changes**: 15
-- **Discontinued products**: 3
+- **Price changes detected**: 17
+- **Stock/availability changes**: 0
+- **Discontinued products**: 1
 
 ## Top 5 Brands
 
@@ -223,31 +223,31 @@ This project has recently gained unexpected attention. It was created for person
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1259
-- **Price increases**: 627
-- **Price decreases**: 581
-- **Average increase**: 11.9%
-- **Average decrease**: -6.1%
+- **Total price changes**: 1246
+- **Price increases**: 628
+- **Price decreases**: 569
+- **Average increase**: 12.0%
+- **Average decrease**: -6.2%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Chilled Boneless Beef Eye of Round Steak Tray Pack | $185.69 | $186.50 | $+0.81 | +0.4% | Increase |
-| Frozen Sliced Turkey Wings, Bag | $162.76 | $163.33 | $+0.57 | +0.4% | Increase |
-| Green pepper | $59.19 | $49.31 | $-9.88 | -16.7% | Decrease |
-| Fine Choice Fresh Marinated Chicken Tray | $90.98 | $91.21 | $+0.23 | +0.3% | Increase |
-| Chilled Chicken Gizzard Tray Pack | $43.46 | $43.32 | $-0.14 | -0.3% | Decrease |
-| Member's Selection Frozen Boneless Pork Loin Roast Tray | $96.26 | $97.11 | $+0.85 | +0.9% | Increase |
-| Frozen Imported Pork Leg Slices | $93.18 | $93.42 | $+0.24 | +0.3% | Increase |
-| Papaya | $36.14 | $35.98 | $-0.16 | -0.4% | Decrease |
-| Member's Selection Frozen Boneless Pork Butt Stew Tray | $78.26 | $78.75 | $+0.49 | +0.6% | Increase |
-| Fresh Whole Chicken for Frying Bag | $291.63 | $292.14 | $+0.51 | +0.2% | Increase |
-| Frozen Whole Boneless Pork Tenderloin Vacuum Packaged | $78.82 | $78.69 | $-0.13 | -0.2% | Decrease |
-| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $143.99 | $145.21 | $+1.22 | +0.8% | Increase |
-| Fresh Chicken Leg Quarters Tray | $95.10 | $95.20 | $+0.10 | +0.1% | Increase |
-| Cultured Cravings Coconut Yogurt 12 Units / 150 g / 5.3 oz | $19.70 | $229.95 | $+210.25 | +1067.3% | Increase |
-| Member's Selection Frozen Bone-In Lamb Shoulder Round Tray | $138.06 | $138.44 | $+0.38 | +0.3% | Increase |
+| Frozen Beef Feet  | $128.00 | $128.68 | $+0.68 | +0.5% | Increase |
+| Frozen Sliced Turkey Wings, Bag | $163.33 | $163.79 | $+0.46 | +0.3% | Increase |
+| Green pepper | $49.31 | $49.05 | $-0.26 | -0.5% | Decrease |
+| Fine Choice Fresh Marinated Chicken Tray | $91.21 | $90.98 | $-0.23 | -0.3% | Decrease |
+| Member's Selection Frozen Boneless Pork Loin Roast Tray | $97.11 | $98.49 | $+1.38 | +1.4% | Increase |
+| Fresh Chicken Thighs Boneless Tray | $90.80 | $90.93 | $+0.13 | +0.1% | Increase |
+| Member's Selection Frozen Bone-In Lamb Stew Bag | $98.06 | $98.21 | $+0.15 | +0.2% | Increase |
+| Fresh Boneless Beef Eye of Round Whole Piece Vacuum Packaged | $421.25 | $424.06 | $+2.81 | +0.7% | Increase |
+| Member's Selection Frozen Bone-In Pork Shoulder Picnic Stew, Tray | $64.03 | $64.12 | $+0.09 | +0.1% | Increase |
+| La Yogurt Yogurt 12 Units / 170 g / 6 oz | $69.70 | $114.95 | $+45.25 | +64.9% | Increase |
+| Fresh Whole Chicken for Frying Bag | $292.14 | $295.36 | $+3.22 | +1.1% | Increase |
+| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $145.21 | $145.73 | $+0.52 | +0.4% | Increase |
+| Fresh Chicken Breast Bone In Tray | $94.66 | $94.75 | $+0.09 | +0.1% | Increase |
+| Member's Selection Chilled Ground Beef | $352.94 | $356.58 | $+3.64 | +1.0% | Increase |
+| Member's Selection Frozen Skinless Boneless Beef Stew Tray | $110.53 | $110.70 | $+0.17 | +0.2% | Increase |
 
 ## Biggest Price Increases (All Time)
 
@@ -283,8 +283,8 @@ This project has recently gained unexpected attention. It was created for person
 
 | Product | Brand | Last Known Price | Discontinued Date |
 |---------|-------|------------------|-------------------|
+| Club Social Cheese Flavor Crackers 3 Units / 216 g | Club Social | $44.95 | 2026-12-25 |
 | Kawan Flaky Paratha 25 Units | Kawan | $99.95 | 2026-12-24 |
-| Oreo Golden Vanilla Flavor Cookies 2 Units / 432 g | Oreo | $44.95 | 2026-12-24 |
 | Nature Valley Strawberry Wafer Bars with Oat Butter 20 Units 36 g / 1.3 oz | Nature Valley | $99.70 | 2026-12-24 |
 | Dare Real Fruit Superfruit Gummies 18 Units / 55 g | Dare | $88.70 | 2026-12-23 |
 | Sunberry Farms Organic Guava Nectar Juice - Gluten Free 3.78 L / 128 oz | Sunberry Farms | $88.95 | 2026-12-23 |
