@@ -8,9 +8,9 @@
 ## Database Changes
 - **New products added**: 0
 - **Existing products updated**: 1200
-- **Price changes detected**: 17
+- **Price changes detected**: 0
 - **Stock/availability changes**: 0
-- **Discontinued products**: 1
+- **Discontinued products**: 0
 
 ## Top 5 Brands
 
@@ -40,11 +40,11 @@
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1246
-- **Price increases**: 628
-- **Price decreases**: 569
-- **Average increase**: 12.0%
-- **Average decrease**: -6.2%
+- **Total price changes**: 1195
+- **Price increases**: 601
+- **Price decreases**: 549
+- **Average increase**: 12.4%
+- **Average decrease**: -6.4%
 
 ## Recent Price Changes
 
