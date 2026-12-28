@@ -185,15 +185,15 @@ This project has recently gained unexpected attention. It was created for person
 
 ## Basic Analysis
 - **Total products scraped**: 1200
-- **Total value**: $149,908.76
-- **Average price**: $124.92
+- **Total value**: $149,948.76
+- **Average price**: $124.96
 
 ## Database Changes
 - **New products added**: 0
 - **Existing products updated**: 1200
-- **Price changes detected**: 0
-- **Stock/availability changes**: 0
-- **Discontinued products**: 0
+- **Price changes detected**: 16
+- **Stock/availability changes**: 18
+- **Discontinued products**: 2
 
 ## Top 5 Brands
 
@@ -223,31 +223,31 @@ This project has recently gained unexpected attention. It was created for person
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1195
-- **Price increases**: 601
-- **Price decreases**: 549
-- **Average increase**: 12.4%
-- **Average decrease**: -6.4%
+- **Total price changes**: 1154
+- **Price increases**: 588
+- **Price decreases**: 524
+- **Average increase**: 12.5%
+- **Average decrease**: -6.7%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Frozen Beef Feet  | $128.00 | $128.68 | $+0.68 | +0.5% | Increase |
-| Frozen Sliced Turkey Wings, Bag | $163.33 | $163.79 | $+0.46 | +0.3% | Increase |
-| Green pepper | $49.31 | $49.05 | $-0.26 | -0.5% | Decrease |
-| Fine Choice Fresh Marinated Chicken Tray | $91.21 | $90.98 | $-0.23 | -0.3% | Decrease |
-| Member's Selection Frozen Boneless Pork Loin Roast Tray | $97.11 | $98.49 | $+1.38 | +1.4% | Increase |
-| Fresh Chicken Thighs Boneless Tray | $90.80 | $90.93 | $+0.13 | +0.1% | Increase |
-| Member's Selection Frozen Bone-In Lamb Stew Bag | $98.06 | $98.21 | $+0.15 | +0.2% | Increase |
-| Fresh Boneless Beef Eye of Round Whole Piece Vacuum Packaged | $421.25 | $424.06 | $+2.81 | +0.7% | Increase |
-| Member's Selection Frozen Bone-In Pork Shoulder Picnic Stew, Tray | $64.03 | $64.12 | $+0.09 | +0.1% | Increase |
-| La Yogurt Yogurt 12 Units / 170 g / 6 oz | $69.70 | $114.95 | $+45.25 | +64.9% | Increase |
-| Fresh Whole Chicken for Frying Bag | $292.14 | $295.36 | $+3.22 | +1.1% | Increase |
-| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $145.21 | $145.73 | $+0.52 | +0.4% | Increase |
-| Fresh Chicken Breast Bone In Tray | $94.66 | $94.75 | $+0.09 | +0.1% | Increase |
-| Member's Selection Chilled Ground Beef | $352.94 | $356.58 | $+3.64 | +1.0% | Increase |
-| Member's Selection Frozen Skinless Boneless Beef Stew Tray | $110.53 | $110.70 | $+0.17 | +0.2% | Increase |
+| Steep Organic Lemon Ginger Tea 60 bags / 2.2 g / 0.07 oz | $109.95 | $89.95 | $-20.00 | -18.2% | Decrease |
+| Philadelphia Cream Cheese 2 Units / 453 g / 16 oz | $114.95 | $96.95 | $-18.00 | -15.7% | Decrease |
+| Froot Loops, Corn Pops, Apple Jacks, Cocoa Krispies and Frosted Flakes Assorted Cereal Pack 25 Units | $86.95 | $109.95 | $+23.00 | +26.5% | Increase |
+| Badia Tropical Seasoning Spice Mix No MSG 793.8 g / 28 oz | $69.95 | $82.95 | $+13.00 | +18.6% | Increase |
+| Corn Flakes Cereal 1.21 kg / 43 oz | $82.95 | $99.95 | $+17.00 | +20.5% | Increase |
+| Snack Pack Chocolate and Vanilla Pudding 36 Units / 92 g / 3 oz | $169.95 | $140.95 | $-29.00 | -17.1% | Decrease |
+| Hellmann's Real Mayonnaise Prepared with Country Eggs 2 Units / 887 mL / 30 oz | $75.95 | $89.95 | $+14.00 | +18.4% | Increase |
+| LAY'S Classic Toasted Chips 425.2 g / 15 oz | $37.95 | $44.95 | $+7.00 | +18.4% | Increase |
+| Philadelphia Cream Cheese 2 Units / 454 g / 1 lb | $107.95 | $127.95 | $+20.00 | +18.5% | Increase |
+| Badia Red Crushed Pepper 340 g / 12 oz | $32.95 | $38.95 | $+6.00 | +18.2% | Increase |
+| Nutri Grain Baked & Filled Cereal Bars 36 Bars / 37 g / 1.3 oz | $116.95 | $96.95 | $-20.00 | -17.1% | Decrease |
+| Just About Foods Organic Chia Seeds 907 g / 2 lb | $74.95 | $59.95 | $-15.00 | -20.0% | Decrease |
+| Bob's Red Mill Oatmeal with Protein 1.81 kg / 4 lb | $154.95 | $125.95 | $-29.00 | -18.7% | Decrease |
+| Member's Selection Straight Cut Frozen French Fries for Frying 10 kg / 22 lb | $144.95 | $149.95 | $+5.00 | +3.4% | Increase |
+| Kraft Macaroni and Cheese 5 Units / 206 g / 7.2 oz | $64.95 | $79.95 | $+15.00 | +23.1% | Increase |
 
 ## Biggest Price Increases (All Time)
 
@@ -283,8 +283,9 @@ This project has recently gained unexpected attention. It was created for person
 
 | Product | Brand | Last Known Price | Discontinued Date |
 |---------|-------|------------------|-------------------|
+| Oreo Golden Vanilla Flavor Cookies 2 Units / 432 g | Oreo | $44.95 | 2026-12-27 |
+| Moo! Evaporated Milk Low Fat 12 Units / 250 mL / 8.4 oz | Moo | $74.95 | 2026-12-27 |
 | Club Social Cheese Flavor Crackers 3 Units / 216 g | Club Social | $44.95 | 2026-12-25 |
-| Kawan Flaky Paratha 25 Units | Kawan | $99.95 | 2026-12-24 |
 | Nature Valley Strawberry Wafer Bars with Oat Butter 20 Units 36 g / 1.3 oz | Nature Valley | $99.70 | 2026-12-24 |
 | Dare Real Fruit Superfruit Gummies 18 Units / 55 g | Dare | $88.70 | 2026-12-23 |
 | Sunberry Farms Organic Guava Nectar Juice - Gluten Free 3.78 L / 128 oz | Sunberry Farms | $88.95 | 2026-12-23 |
@@ -292,7 +293,6 @@ This project has recently gained unexpected attention. It was created for person
 | Nilo Coconut Water 12 Units / 320 mL / 10.82 oz | Nilo | $109.95 | 2026-12-23 |
 | Carr's Assorted Seasonal Crackers 400 g | Carr's | $60.70 | 2026-12-23 |
 | Quaker Quick Oats 2 Units /  1.13 kg / 40 oz | Quaker | $59.70 | 2026-12-23 |
-| Gomi Boom Eye-Shaped Watermelon-flavored Gummies 1.2 kg | Gomi Boom | $59.70 | 2026-12-22 |
 
 ## New Products Added Today
 No new products added today.
