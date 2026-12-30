@@ -185,15 +185,15 @@ This project has recently gained unexpected attention. It was created for person
 
 ## Basic Analysis
 - **Total products scraped**: 1200
-- **Total value**: $149,601.01
-- **Average price**: $124.67
+- **Total value**: $149,591.90
+- **Average price**: $124.66
 
 ## Database Changes
 - **New products added**: 0
 - **Existing products updated**: 1200
-- **Price changes detected**: 23
-- **Stock/availability changes**: 25
-- **Discontinued products**: 3
+- **Price changes detected**: 20
+- **Stock/availability changes**: 39
+- **Discontinued products**: 2
 
 ## Top 5 Brands
 
@@ -209,45 +209,45 @@ This project has recently gained unexpected attention. It was created for person
 
 | Title | Brand | Price (TTD) | Availability |
 |-------|-------|-------------|--------------|
-| Member's Selection Frozen Boneless Salmon Portions with Skin 680 g / 1.5 lb | Member's Selection | $177.95 | true |
-| Breakstone's Cottage Cheese 680 g / 1.5 lb | Breakstone's | $49.95 | true |
-| Member's Selection Tuna in Water 6 Units / 136 g / 6 oz | Member's Selection | $65.95 | true |
-| Member's Selection Cold Extracted Extra Virgin Olive Oil 2 L | Member's Selection | $149.95 | true |
-| Rastelli’s Ribeye Steak 2 Units / 225 g / 8 oz | Rastelli's | $124.95 | true |
-| Fresh Eggs 30 Units |  | $59.95 | true |
-| Member's Selection Shredded Mozzarella Cheese 2 Units / 680 g / 1.5 lb | Member's Selection | $96.95 | true |
-| Cherry 453 g / 1 lb |  | $84.95 | true |
-| McCain Supercrisps Fries 2 kg / 4.4 lb | McCain | $69.95 | true |
-| Member's Selection Sparkling Fruit-Flavored Water Zero Sugar 24 Units / 503 mL / 17 oz | Member's Selection | $156.95 | true |
+| Country Crock Plant Butter with Olive Oil 8 Units / 113.4 g / 4 oz | Country Crock | $99.95 | true |
+| Member's Selection Non-Fat Plain Greek Yogurt 12 Units / 150 g / 5.3 oz | Member's Selection | $147.95 | true |
+| Oikos Pro Protein Yogurt Strawberry and Peach 12 Units / 207 mL / 7 oz | Oikos | $219.95 | true |
+| Crix Limited Edition Crackers in Glass Jar 288 g / 10 oz | Crix | $36.95 | true |
+| Setton Farms Raw Shelled Pistachios 567 g / 20 oz | Setton Farms | $259.95 | true |
+| Sol-ti Organic Functional Turmeric Shot 12 Units / 59 g / 2.1 oz  | Sol–ti | $299.95 | true |
+| Kahlua Coffee Temptations Praline-Style Chocolates 301 g / 10.06 oz | Kahlua | $134.95 | true |
+| Truffettes A La Francaise Premium Cocoa Chocolate Truffles 375 g / 13 oz | Truffettes | $144.95 | true |
+| Constance Estate Herb and Garlic Infused Coconut Oil 2 Units / 500 mL / 16.9 oz | Constance Estate | $62.95 | true |
+| Moo Sweetened Condensed Milk 5 Units / 350 g / 12.35 oz | Moo | $74.95 | true |
 
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1177
-- **Price increases**: 593
-- **Price decreases**: 542
-- **Average increase**: 12.4%
-- **Average decrease**: -7.1%
+- **Total price changes**: 1170
+- **Price increases**: 590
+- **Price decreases**: 539
+- **Average increase**: 12.5%
+- **Average decrease**: -7.2%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Bauducco Chocolate-Covered Ginger Cookies 340 g / 12 oz | $49.70 | $24.70 | $-25.00 | -50.3% | Decrease |
-| Stahl Meyer Whole Smoked Frozen Turkey Thigh | $72.83 | $72.95 | $+0.12 | +0.2% | Increase |
-| Basilur Winter Festival Black Tea in Collectible Christmas Tin / 75 g / 2.65 oz | $89.95 | $59.70 | $-30.25 | -33.6% | Decrease |
-| Chilled Boneless Beef Eye of Round Steak Tray Pack | $186.50 | $186.77 | $+0.27 | +0.1% | Increase |
-| Green pepper | $49.05 | $45.62 | $-3.43 | -7.0% | Decrease |
-| Frozen Skinless Boneless Beef Shoulder Clod Steaks Tray | $118.98 | $118.79 | $-0.19 | -0.2% | Decrease |
-| Member's Selection Frozen Bone-In Lamb Stew Bag | $98.21 | $98.35 | $+0.14 | +0.1% | Increase |
-| Frozen Imported Pork Leg Slices | $93.42 | $84.26 | $-9.16 | -9.8% | Decrease |
-| Papaya | $35.98 | $35.89 | $-0.09 | -0.3% | Decrease |
-| Charles Chocolates Jordan Almonds 1 kg  | $76.95 | $49.70 | $-27.25 | -35.4% | Decrease |
-| Suzy's Rum Raisin Cheesecake with Caramel and Walnuts 12 Slices | $148.70 | $131.70 | $-17.00 | -11.4% | Decrease |
-| Iceberg Lettuce Unit | $24.95 | $26.95 | $+2.00 | +8.0% | Increase |
-| Member’s Selection Canola Oil 2 Units / 2.84 L / 96 oz | $194.95 | $189.95 | $-5.00 | -2.6% | Decrease |
-| Member's Selection Frozen Skin On Boneless Trout Fillet Vacuum Packaged Bag | $199.32 | $198.90 | $-0.42 | -0.2% | Decrease |
-| Basilur Festive Delight Black Tea in Collectible Christmas Tin / 75 g / 2.65 oz | $89.95 | $59.70 | $-30.25 | -33.6% | Decrease |
+| Stahl Meyer Whole Smoked Frozen Turkey Thigh | $72.95 | $72.83 | $-0.12 | -0.2% | Decrease |
+| Vital Organics Green Organic Cold Press Green Juice 1 L | $55.95 | $54.95 | $-1.00 | -1.8% | Decrease |
+| Member's Selection Ready-to-Eat Barbecue Flavored Chicken Wings | $160.12 | $159.56 | $-0.56 | -0.3% | Decrease |
+| Member's Selection Frozen Boneless Pork Loin Roast Tray | $98.49 | $98.80 | $+0.31 | +0.3% | Increase |
+| Member's Selection Frozen Bone-In Lamb Stew Bag | $98.35 | $98.50 | $+0.15 | +0.2% | Increase |
+| Member's Selection Frozen Lamb Neck, Bone in, skinless, Tray | $92.89 | $93.03 | $+0.14 | +0.2% | Increase |
+| Member's Selection Frozen Boneless Pork Butt Stew Tray | $78.75 | $78.63 | $-0.12 | -0.2% | Decrease |
+| Gouda Cheese Block | $90.92 | $90.78 | $-0.14 | -0.2% | Decrease |
+| Member's Selection Frozen Skinless Boneless Beef Shoulder Clod Roast Tray Pack | $145.73 | $145.90 | $+0.17 | +0.1% | Increase |
+| Frozen Lamb Shoulder Chops Tray | $130.13 | $130.32 | $+0.19 | +0.1% | Increase |
+| Papaya | $35.89 | $35.73 | $-0.16 | -0.4% | Decrease |
+| Frozen Whole Boneless Pork Tenderloin Vacuum Packaged | $78.69 | $78.55 | $-0.14 | -0.2% | Decrease |
+| Klim Powdered Milk 1.6 kg / 56.4 oz | $109.95 | $99.70 | $-10.25 | -9.3% | Decrease |
+| Member's Selection Frozen Skin On Boneless Trout Fillet Vacuum Packaged Bag | $198.90 | $197.62 | $-1.28 | -0.6% | Decrease |
+| Fresh Chicken Breast Bone In Tray | $94.75 | $94.66 | $-0.09 | -0.1% | Decrease |
 
 ## Biggest Price Increases (All Time)
 
@@ -283,16 +283,16 @@ This project has recently gained unexpected attention. It was created for person
 
 | Product | Brand | Last Known Price | Discontinued Date |
 |---------|-------|------------------|-------------------|
+| Sacla Hot Sauce for Arrabbiata Pasta with Tomatoes and Chili Peppers / 2 Units / 680 g / 24 oz | Sacla | $58.70 | 2026-12-29 |
+| Bagelmania Artisanal Simple Bagel Bread 6 Units | Bagelmania | $34.95 | 2026-12-29 |
 | Stauffers Snaps Crispy Pumpkin Flavor Cookies with Spices 397 g / 14 oz | Stauffers | $44.70 | 2026-12-28 |
 | Dare Maple Leaf Cream Cookies 2 Units / 300 g / 10.5 oz | Dare | $64.95 | 2026-12-28 |
-| Kawan Flaky Paratha 25 Units | Kawan | $99.95 | 2026-12-28 |
 | Oreo Golden Vanilla Flavor Cookies 2 Units / 432 g | Oreo | $44.95 | 2026-12-27 |
 | Club Social Cheese Flavor Crackers 3 Units / 216 g | Club Social | $44.95 | 2026-12-25 |
 | Nature Valley Strawberry Wafer Bars with Oat Butter 20 Units 36 g / 1.3 oz | Nature Valley | $99.70 | 2026-12-24 |
 | Dare Real Fruit Superfruit Gummies 18 Units / 55 g | Dare | $88.70 | 2026-12-23 |
 | Sunberry Farms Organic Guava Nectar Juice - Gluten Free 3.78 L / 128 oz | Sunberry Farms | $88.95 | 2026-12-23 |
 | Guapa Frozen Pigeons Peas 908 g / 2 lb | Guapa | $59.95 | 2026-12-23 |
-| Nilo Coconut Water 12 Units / 320 mL / 10.82 oz | Nilo | $109.95 | 2026-12-23 |
 
 ## New Products Added Today
 No new products added today.
