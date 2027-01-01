@@ -185,15 +185,15 @@ This project has recently gained unexpected attention. It was created for person
 
 ## Basic Analysis
 - **Total products scraped**: 1200
-- **Total value**: $149,605.18
-- **Average price**: $124.67
+- **Total value**: $149,899.27
+- **Average price**: $124.92
 
 ## Database Changes
-- **New products added**: 1
-- **Existing products updated**: 1199
-- **Price changes detected**: 60
-- **Stock/availability changes**: 13
-- **Discontinued products**: 2
+- **New products added**: 3
+- **Existing products updated**: 1197
+- **Price changes detected**: 25
+- **Stock/availability changes**: 6
+- **Discontinued products**: 3
 
 ## Top 5 Brands
 
@@ -210,44 +210,44 @@ This project has recently gained unexpected attention. It was created for person
 | Title | Brand | Price (TTD) | Availability |
 |-------|-------|-------------|--------------|
 | Country Crock Plant Butter with Olive Oil 8 Units / 113.4 g / 4 oz | Country Crock | $99.95 | true |
-| Member's Selection Non-Fat Plain Greek Yogurt 12 Units / 150 g / 5.3 oz | Member's Selection | $79.70 | true |
-| Oikos Pro Protein Yogurt Strawberry and Peach 12 Units / 207 mL / 7 oz | Oikos | $219.95 | true |
+| Member's Selection Non-Fat Plain Greek Yogurt 12 Units / 150 g / 5.3 oz | Member's Selection | $147.95 | true |
+| Sol-ti Organic Functional Turmeric Shot 12 Units / 59 g / 2.1 oz  | Sol–ti | $277.95 | true |
 | Crix Limited Edition Crackers in Glass Jar 288 g / 10 oz | Crix | $36.95 | true |
 | Setton Farms Raw Shelled Pistachios 567 g / 20 oz | Setton Farms | $259.95 | true |
-| Sol-ti Organic Functional Turmeric Shot 12 Units / 59 g / 2.1 oz  | Sol–ti | $277.95 | true |
 | Kahlua Coffee Temptations Praline-Style Chocolates 301 g / 10.06 oz | Kahlua | $134.95 | true |
-| Truffettes A La Francaise Premium Cocoa Chocolate Truffles 375 g / 13 oz | Truffettes | $144.95 | true |
 | Constance Estate Herb and Garlic Infused Coconut Oil 2 Units / 500 mL / 16.9 oz | Constance Estate | $62.95 | true |
-| Moo Sweetened Condensed Milk 5 Units / 350 g / 12.35 oz | Moo | $74.95 | true |
+| Chung Chun Brand Dried Shiitake Mushrooms 3 Units / 65 g | Chung Chun | $65.95 | true |
+| Truffettes A La Francaise Premium Cocoa Chocolate Truffles 375 g / 13 oz | Truffettes | $144.95 | true |
+| Trini Mix Macerated Fruit Mix for Black Cake 750 mL / 25.36 oz | Trini Mix | $49.70 | true |
 
 # PriceSmart Price Analysis Report
 
 ## Price Change Summary (Last 30 Days)
-- **Total price changes**: 1147
-- **Price increases**: 580
-- **Price decreases**: 526
-- **Average increase**: 11.3%
-- **Average decrease**: -7.5%
+- **Total price changes**: 1134
+- **Price increases**: 574
+- **Price decreases**: 517
+- **Average increase**: 10.7%
+- **Average decrease**: -7.3%
 
 ## Recent Price Changes
 
 | Product | Old Price | New Price | Change | % Change | Type |
 |---------|-----------|-----------|--------|----------|------|
-| Tropicland Frozen Mango Chunks 2.2 kg / 5 lb | $94.95 | $99.95 | $+5.00 | +5.3% | Increase |
-| Iceberg Lettuce Unit | $26.95 | $21.95 | $-5.00 | -18.6% | Decrease |
-| Cauliflower 1 Unit | $69.95 | $37.95 | $-32.00 | -45.7% | Decrease |
-| Romaine Lettuce Hearts 3 Units | $54.94 | $34.95 | $-19.99 | -36.4% | Decrease |
-| Hickory House Smoked Salmon 2 Units / 227 g / 8 oz | $199.95 | $207.95 | $+8.00 | +4.0% | Increase |
-| Fresh Celery  | $21.95 | $32.95 | $+11.00 | +50.1% | Increase |
-| Member's Selection Premium Smoked Turkey Breast 2 Units / 340 g / 12 oz | $81.95 | $79.95 | $-2.00 | -2.4% | Decrease |
-| Member's Selection Sliced Smoked Bacon 2 Units / 680 g / 24 oz | $119.95 | $117.95 | $-2.00 | -1.7% | Decrease |
-| Basilur Winter Festival Black Tea in Collectible Christmas Tin / 75 g / 2.65 oz | $59.70 | $39.70 | $-20.00 | -33.5% | Decrease |
-| Chilled Boneless Beef Eye of Round Steak Tray Pack | $186.77 | $187.31 | $+0.54 | +0.3% | Increase |
-| Fresh Chicken Wings | $77.67 | $77.42 | $-0.25 | -0.3% | Decrease |
-| Frozen Beef Feet  | $128.68 | $128.00 | $-0.68 | -0.5% | Decrease |
-| Just About Foods Organic and Creamy Peanut Butter 1.13 kg / 40 oz | $96.95 | $77.45 | $-19.50 | -20.1% | Decrease |
-| Member's Selection Frozen Boneless Pork Loin Roast Tray | $98.80 | $99.12 | $+0.32 | +0.3% | Increase |
-| Member's Selection Frozen Bone-In Lamb Stew Bag | $98.50 | $98.80 | $+0.30 | +0.3% | Increase |
+| Swiss Miss Cocoa Powder Rich Chocolate Flavor 1.98 kg / 70 oz | $0.00 | $119.95 | $+119.95 | +100.0% | New |
+| Member's Selection Frozen Boneless Pork Butt Stew Tray | $78.63 | $78.50 | $-0.13 | -0.2% | Decrease |
+| Frozen Pork Belly Skin On Sliced Tray  | $91.94 | $91.72 | $-0.22 | -0.2% | Decrease |
+| Frozen Rack of Lamb | $274.91 | $271.55 | $-3.36 | -1.2% | Decrease |
+| Member's Selection Frozen Boneless Pork Loin Roast Tray | $99.12 | $100.08 | $+0.96 | +1.0% | Increase |
+| Member's Selection Frozen Bone-In Lamb Stew Bag | $98.80 | $98.95 | $+0.15 | +0.2% | Increase |
+| Frozen Skinless Boneless Beef Shoulder Clod Steaks Tray | $118.79 | $118.98 | $+0.19 | +0.2% | Increase |
+| Fresh Beef Striploin Steak Tray | $184.41 | $184.99 | $+0.58 | +0.3% | Increase |
+| Ribeye Choice Fillet Fresh Tray | $402.28 | $393.82 | $-8.46 | -2.1% | Decrease |
+| Fresh Boneless Beef Eye of Round Whole Piece Vacuum Packaged | $424.06 | $429.44 | $+5.38 | +1.3% | Increase |
+| Frozen Lamb Shoulder Chops Tray | $130.32 | $130.50 | $+0.18 | +0.1% | Increase |
+| Papaya | $35.73 | $35.66 | $-0.07 | -0.2% | Decrease |
+| Fresh Whole Chicken for Frying Bag | $295.36 | $295.87 | $+0.51 | +0.2% | Increase |
+| Frozen Whole Boneless Pork Tenderloin Vacuum Packaged | $78.41 | $78.28 | $-0.13 | -0.2% | Decrease |
+| Fresh Chicken Leg Quarters Tray | $95.30 | $95.20 | $-0.10 | -0.1% | Decrease |
 
 ## Biggest Price Increases (All Time)
 
@@ -283,6 +283,9 @@ This project has recently gained unexpected attention. It was created for person
 
 | Product | Brand | Last Known Price | Discontinued Date |
 |---------|-------|------------------|-------------------|
+| Munchies Flamin' Hot Flavored Snack Mix 262.2 g / 9.25 oz | Munchies | $44.95 | 2026-12-31 |
+| EVE Sardines in Soybean Oil 6 Units / 106 g | Eve | $46.95 | 2026-12-31 |
+| Marbella Plantain and Cheese Sushi Roll 10 Units | Marbella | $58.95 | 2026-12-31 |
 | Cherry Tomato 500 g / 1.1 lb |  | $32.95 | 2026-12-30 |
 | LUSH Assorted Fruit Drink 24 Units / 200 mL | Lush | $59.95 | 2026-12-30 |
 | Sacla Hot Sauce for Arrabbiata Pasta with Tomatoes and Chili Peppers / 2 Units / 680 g / 24 oz | Sacla | $58.70 | 2026-12-29 |
@@ -290,12 +293,11 @@ This project has recently gained unexpected attention. It was created for person
 | Stauffers Snaps Crispy Pumpkin Flavor Cookies with Spices 397 g / 14 oz | Stauffers | $44.70 | 2026-12-28 |
 | Dare Maple Leaf Cream Cookies 2 Units / 300 g / 10.5 oz | Dare | $64.95 | 2026-12-28 |
 | Oreo Golden Vanilla Flavor Cookies 2 Units / 432 g | Oreo | $44.95 | 2026-12-27 |
-| Club Social Cheese Flavor Crackers 3 Units / 216 g | Club Social | $44.95 | 2026-12-25 |
-| Nature Valley Strawberry Wafer Bars with Oat Butter 20 Units 36 g / 1.3 oz | Nature Valley | $99.70 | 2026-12-24 |
-| Dare Real Fruit Superfruit Gummies 18 Units / 55 g | Dare | $88.70 | 2026-12-23 |
 
 ## New Products Added Today
 
 | Product | Brand | Price | Category |
 |---------|-------|-------|----------|
-| Chosen Foods Squeezable Avocado Oil 800 mL / 27.05 oz | Chosen Foods | $169.95 | G10D03 |
+| Swiss Miss Cocoa Powder Rich Chocolate Flavor 1.98 kg / 70 oz | Swiss Miss | $119.95 | G10D03 |
+| Welch's Zero Assorted Flavor Juice Drinks 24 Units / 295 mL / 10 oz | Welch's | $184.95 | G10D03 |
+| Ocean Spray Zero Sugar-Added Mixed Berry Juice 2 Units / 1.89 L / 64 oz | Ocean Spray | $77.95 | G10D03 |
